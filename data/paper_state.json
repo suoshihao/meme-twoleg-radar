@@ -5,57 +5,13 @@
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
     "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796904175404
   },
-  "openSignals": [
-    {
-      "id": 2,
-      "ca": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
-      "symbol": "SPRTN",
-      "pairAddress": "57JWMxDJAFpGv98cvffhLopkqA8HzEf3QFk7fPc6eLSo",
-      "entryTs": 1796901300000,
-      "signalTime": "2026-12-10T11:23:37.337Z",
-      "stage": "consolidation",
-      "entryMcap": 238579,
-      "entryPrice": 0.00023911975479065406,
-      "stopPrice": 0.0001978322136775879,
-      "targetPrice": 0.00032169483701678637,
-      "sdPct": 0.1727,
-      "inGoldenBand": true,
-      "metrics": {
-        "leg1Multiple": 9.6,
-        "pullbackPct": 37.8,
-        "reboundPct": 48.1,
-        "consRangePct": 17.2,
-        "volRatio": 0.09,
-        "peakPrice": 0.0002594865071715198,
-        "pbLow": 0.0001614189501305725,
-        "consLow": 0.00020395073575009062
-      }
-    },
-    {
-      "id": 3,
-      "ca": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
-      "symbol": "Cupsey",
-      "pairAddress": "DfSgsP9SNCWN4NjuGXvZ7VTkqjC54CHSpp3QB5fsYddF",
-      "entryTs": 1796904000000,
-      "signalTime": "2026-12-10T12:03:10.871Z",
-      "stage": "consolidation",
-      "entryMcap": 1561055,
-      "entryPrice": 0.0015595352401184884,
-      "stopPrice": 0.0013661773584994056,
-      "targetPrice": 0.001946251003356654,
-      "sdPct": 0.124,
-      "chipScore": 100,
-      "vpGrade": "strong",
-      "vpC": 43.2,
-      "vpD": 32.6
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 1,
+    "settled": 3,
     "wins": 0,
     "partials": 0,
-    "losses": 1,
-    "expired": 0,
-    "totalR": -1
+    "losses": 2,
+    "expired": 1,
+    "totalR": -2.004
   }
 }
