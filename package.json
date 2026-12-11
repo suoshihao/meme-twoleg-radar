@@ -1,0 +1,16 @@
+{
+  "name": "meme-twoleg-v2",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Zero-token local Meme Two-Leg strategy scanner, paper ledger, and K-line backtest engine",
+  "scripts": {
+    "extract": "node src/data/extract-muse-ledger.js",
+    "collect": "node src/data/collect-dataset.js --target 35",
+    "backtest": "node src/backtest/run-backtest.js",
+    "grid": "node src/backtest/grid-search.js",
+    "scan": "node src/scanner/run-scan.js",
+    "radar": "node src/scanner/watchlist-engine.js",
+    "daemon": "node src/scanner/watchlist-engine.js --loop 10",
+    "watchlist": "node src/scanner/watchlist-engine.js --list"
+  }
+}
