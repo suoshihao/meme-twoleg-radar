@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Meme 二段前端雷达看板 v3</title>
+<style>
+  :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#e5e7eb; --muted:#94a3b8; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:24px; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  h1 { margin:0 0 6px; font-size:22px; }
+  .sub { color:var(--muted); font-size:13px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:22px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+  .card .k { color:var(--muted); font-size:12px; }
+  .card .v { font-size:24px; font-weight:700; margin-top:4px; }
+  .section { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:20px; overflow-x:auto; }
+  .section h2 { margin:0 0 12px; font-size:16px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:middle; }
+  th { color:var(--muted); font-weight:600; font-size:12px; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }
+  .muted { color:var(--muted); }
+  .small { font-size:11px; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; }
+  .tag-warn { background:#f59e0b22; color:#f59e0b; font-size:10px; padding:1px 5px; border-radius:4px; }
+  .score { font-weight:700; color:#38bdf8; }
+  a { color:#60a5fa; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+  <h1>🎯 Meme 二段前端状态机雷达看板 (v3 · 零 Token)</h1>
+  <div class="sub">最后刷新：2026-12-10T12:03:38.718Z · 观察池保留 72h（脱离热搜持续伏击缩量横盘）</div>
+
+  <div class="grid">
+    <div class="card"><div class="k">观察池存活标的</div><div class="v">5</div></div>
+    <div class="card"><div class="k">筹码强拖底 (VP双过14%)</div><div class="v" style="color:#10b981">3</div></div>
+    <div class="card"><div class="k">当前入场窗口</div><div class="v" style="color:#38bdf8">1</div></div>
+    <div class="card"><div class="k">纸面开放持仓</div><div class="v">2</div></div>
+    <div class="card"><div class="k">纸面已结算 / 胜率</div><div class="v">1 / 0.0%</div></div>
+    <div class="card"><div class="k">纸面累计净值</div><div class="v" style="color:#ef4444">-1R</div></div>
+  </div>
+
+  <div class="section">
+    <h2>📡 持久化观察池（Stage A 链上筛 + Stage B 脱离热搜 15m K 线伏击）</h2>
+    <table>
+      <thead>
+        <tr><th>代币</th><th>状态</th><th>市值 / 换手</th><th>持币人 / 非池Top10</th><th>成交筹码分布 (VP C/D)</th><th>距高点回撤</th><th>筹码分</th><th>来源</th><th>快捷查看</th></tr>
+      </thead>
+      <tbody><tr>
+      <td><strong>Cupsey</strong><br><span class="mono muted">8nLYWB...pump</span></td>
+      <td><span class="badge" style="background:#10b98122;color:#10b981;border:1px solid #10b98155">🎯 入场窗口</span><br><span class="muted small">横盘+VPstrong sd=12.4%</span></td>
+      <td class="mono">$1,561K<br><span class="muted small">换手 19.38x</span></td>
+      <td class="mono">8325<br><span class="muted small">Top10: 20.48%</span></td>
+      <td><span class="badge" style="background:#10b98122;color:#10b981">strong</span> <span class="mono">C:43.2% D:32.6%</span><br><span class="muted small">偏离VWAP: +64.5%</span></td>
+      <td class="mono">-0%</td>
+      <td><span class="score">100</span></td>
+      <td class="small muted">gecko_trending_p1, gecko_txns_p1, gecko_trending, gecko_txns</td>
+      <td><a href="https://gmgn.ai/sol/token/8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump" target="_blank">GMGN</a> · <a href="https://dexscreener.com/solana/DfSgsP9SNCWN4NjuGXvZ7VTkqjC54CHSpp3QB5fsYddF" target="_blank">Dex</a></td>
+    </tr>
+<tr>
+      <td><strong>QNTS</strong><br><span class="mono muted">BBMpZ9...pump</span></td>
+      <td><span class="badge" style="background:#a78bfa22;color:#a78bfa;border:1px solid #a78bfa55">🧩 形态酝酿</span><br><span class="muted small">rally sd=35.7% VP:weak</span></td>
+      <td class="mono">$704K<br><span class="muted small">换手 28.74x</span></td>
+      <td class="mono">2355<br><span class="muted small">Top10: 15.89%</span></td>
+      <td><span class="badge" style="background:#94a3b822;color:#94a3b8">weak</span> <span class="mono">C:12.6% D:11.7%</span><br><span class="muted small">偏离VWAP: -57.6%</span></td>
+      <td class="mono">-0%</td>
+      <td><span class="score">98</span></td>
+      <td class="small muted">gecko_trending_p1, gecko_trending</td>
+      <td><a href="https://gmgn.ai/sol/token/BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump" target="_blank">GMGN</a> · <a href="https://dexscreener.com/solana/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1" target="_blank">Dex</a></td>
+    </tr>
+<tr>
+      <td><strong>CLAWDE</strong><br><span class="mono muted">HScgBM...pump</span></td>
+      <td><span class="badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b55">📈 拉升观察</span><br><span class="muted small">拉升中 sd=21.3% VP:strong</span></td>
+      <td class="mono">$1,216K<br><span class="muted small">换手 18.84x</span></td>
+      <td class="mono">6973<br><span class="muted small">Top10: 8.07%</span></td>
+      <td><span class="badge" style="background:#10b98122;color:#10b981">strong</span> <span class="mono">C:18.3% D:80.5%</span><br><span class="muted small">偏离VWAP: +92.7%</span></td>
+      <td class="mono">-0%</td>
+      <td><span class="score">100</span></td>
+      <td class="small muted">gecko_txns_p1, gecko_txns</td>
+      <td><a href="https://gmgn.ai/sol/token/HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump" target="_blank">GMGN</a> · <a href="https://dexscreener.com/solana/FXcydxGeshsAw9FddHnBoV7aHFDCasXpyrebnGYNYKGt" target="_blank">Dex</a></td>
+    </tr>
+<tr>
+      <td><strong>HOLD</strong> <span class="tag-warn">Boost</span><br><span class="mono muted">qrzxt6...pump</span></td>
+      <td><span class="badge" style="background:#64748b22;color:#64748b;border:1px solid #64748b55">👁️ 一段入池</span><br><span class="muted small">仍在下探回撤低点（自由落体）</span></td>
+      <td class="mono">$1,094K<br><span class="muted small">换手 15.69x</span></td>
+      <td class="mono">6820<br><span class="muted small">Top10: 23.71%</span></td>
+      <td><span class="badge" style="background:#10b98122;color:#10b981">strong</span> <span class="mono">C:37.4% D:33.3%</span><br><span class="muted small">偏离VWAP: +16.1%</span></td>
+      <td class="mono">-13.3%</td>
+      <td><span class="score">100</span></td>
+      <td class="small muted">gecko_trending_p1, gecko_txns_p1, gecko_trending, gecko_txns</td>
+      <td><a href="https://gmgn.ai/sol/token/qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump" target="_blank">GMGN</a> · <a href="https://dexscreener.com/solana/HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E" target="_blank">Dex</a></td>
+    </tr>
+<tr>
+      <td><strong>UEI</strong><br><span class="mono muted">9djms1...pump</span></td>
+      <td><span class="badge" style="background:#64748b22;color:#64748b;border:1px solid #64748b55">👁️ 一段入池</span><br><span class="muted small">拉升倍数不足(1.47x &lt; 1.5x)</span></td>
+      <td class="mono">$211K<br><span class="muted small">换手 47.04x</span></td>
+      <td class="mono">10270<br><span class="muted small">Top10: 22.28%</span></td>
+      <td><span class="badge" style="background:#94a3b822;color:#94a3b8">weak</span> <span class="mono">C:15.3% D:0%</span><br><span class="muted small">偏离VWAP: -66.9%</span></td>
+      <td class="mono">-0%</td>
+      <td><span class="score">100</span></td>
+      <td class="small muted">gecko_txns_p1, gecko_txns</td>
+      <td><a href="https://gmgn.ai/sol/token/9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump" target="_blank">GMGN</a> · <a href="https://dexscreener.com/solana/ChnkwCm9vQZwNJgaYV4eQM95rn3PFFEa26CCHq8i9o2T" target="_blank">Dex</a></td>
+    </tr></tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>📒 当前开放纸面单（自动按 15m K 线结算）</h2>
+    <table>
+      <thead><tr><th>ID</th><th>代币</th><th>入场市值</th><th>入场价</th><th>止损价 (sd)</th><th>目标价</th><th>入场时间</th></tr></thead>
+      <tbody><tr>
+    <td class="mono">#2</td>
+    <td><strong>SPRTN</strong></td>
+    <td class="mono">$239K</td>
+    <td class="mono">0.00023911975479065406</td>
+    <td class="mono">0.0001978322136775879 (17.3%)</td>
+    <td class="mono">0.00032169483701678637</td>
+    <td class="small muted">2026-12-10 11:23:37</td>
+  </tr>
+<tr>
+    <td class="mono">#3</td>
+    <td><strong>Cupsey</strong></td>
+    <td class="mono">$1561K</td>
+    <td class="mono">0.0015595352401184884</td>
+    <td class="mono">0.0013661773584994056 (12.4%)</td>
+    <td class="mono">0.001946251003356654</td>
+    <td class="small muted">2026-12-10 12:03:10</td>
+  </tr></tbody>
+    </table>
+  </div>
+</body>
+</html>
