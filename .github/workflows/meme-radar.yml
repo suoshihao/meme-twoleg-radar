@@ -1,0 +1,47 @@
+name: Meme Two-Leg Radar (Zero-Token 24/7)
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meme-radar-run
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Two-Stage Watchlist Radar & Paper Settlement
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node src/scanner/watchlist-engine.js
+
+      - name: Commit updated watchlist, paper ledger & dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/watchlist.json data/paper_state.json data/paper_ledger.jsonl data/alerts.jsonl reports/radar-dashboard.html || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(radar): update watchlist & paper ledger [skip ci]"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
