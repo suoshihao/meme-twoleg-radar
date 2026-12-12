@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:21:07.893Z",
+  "updatedAt": "2026-12-12T20:41:07.037Z",
   "items": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
       "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -87,34 +87,34 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797106865692,
+      "lastKlineCheckedAt": 1797108064836,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 86.4,
+        "vpC": 87.7,
         "vpD": 0,
-        "belowPct": 28.9,
-        "abovePct": 71.1,
-        "vwap": 0.00020785,
-        "vwapDiffPct": -9.3,
-        "pocPrice": 0.00020526,
-        "pocPct": 11.2,
+        "belowPct": 29.3,
+        "abovePct": 70.7,
+        "vwap": 0.00020714,
+        "vwapDiffPct": -8.7,
+        "pocPrice": 0.00020575,
+        "pocPct": 10.8,
         "topWalls": [
           {
-            "price": 0.00020526,
-            "pct": 11.2,
+            "price": 0.00020575,
+            "pct": 10.8,
             "side": "resistance"
           },
           {
-            "price": 0.00018051,
-            "pct": 8.3,
-            "side": "support"
+            "price": 0.00023245,
+            "pct": 8.4,
+            "side": "resistance"
           },
           {
-            "price": 0.00022381,
-            "pct": 8.2,
+            "price": 0.00022355,
+            "pct": 8.3,
             "side": "resistance"
           }
         ]
@@ -148,7 +148,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": 1796904175404,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797105624742,
+      "lastKlineCheckedAt": 1797108023549,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -306,7 +306,7 @@
       "pairAddress": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
       "addedAt": 1796998170116,
       "lastSeenAt": 1796998170116,
-      "lastKlineCheckedAt": 1797104424925,
+      "lastKlineCheckedAt": 1797108021200,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -357,7 +357,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.0% VP:weak"
+      "lastPatternNote": "consolidation sd=3.2% VP:weak"
     }
   }
 }
