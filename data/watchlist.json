@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:08:09.902Z",
+  "updatedAt": "2026-12-12T23:21:09.886Z",
   "items": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
       "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -72,7 +72,7 @@
         "gecko_trending_p1",
         "gecko_trending"
       ],
-      "state": "LEG1_WATCHING",
+      "state": "FORMING",
       "peakMcapUsd": 704386,
       "lastMcapUsd": 704386,
       "liquidityUsd": 56715,
@@ -87,39 +87,39 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797116887700,
+      "lastKlineCheckedAt": 1797117667685,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 71.2,
+        "vpC": 82.9,
         "vpD": 0,
-        "belowPct": 13.4,
-        "abovePct": 86.6,
-        "vwap": 0.00020383,
-        "vwapDiffPct": -12.2,
+        "belowPct": 24.1,
+        "abovePct": 75.9,
+        "vwap": 0.00020318,
+        "vwapDiffPct": -9.8,
         "pocPrice": 0.00020697,
-        "pocPct": 8.7,
+        "pocPct": 8.9,
         "topWalls": [
           {
             "price": 0.00020697,
-            "pct": 8.7,
+            "pct": 8.9,
             "side": "resistance"
           },
           {
             "price": 0.00018058,
-            "pct": 8.4,
-            "side": "resistance"
+            "pct": 8.6,
+            "side": "support"
           },
           {
             "price": 0.00018586,
-            "pct": 7.3,
+            "pct": 7.5,
             "side": "resistance"
           }
         ]
       },
-      "lastPatternNote": "尚未形成有效回升或缩量横盘"
+      "lastPatternNote": "consolidation sd=10.0% VP:weak"
     },
     "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": {
       "ca": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
@@ -207,7 +207,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797116421469,
+      "lastKlineCheckedAt": 1797117626387,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -266,7 +266,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797115223085,
+      "lastKlineCheckedAt": 1797117623751,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
