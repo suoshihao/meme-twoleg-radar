@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:41:06.460Z",
+  "updatedAt": "2026-12-12T19:01:10.162Z",
   "items": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
       "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -87,34 +87,34 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797100864258,
+      "lastKlineCheckedAt": 1797102067961,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 71,
+        "vpC": 64.4,
         "vpD": 0,
-        "belowPct": 15.8,
-        "abovePct": 84.2,
-        "vwap": 0.00021161,
-        "vwapDiffPct": -13.6,
+        "belowPct": 11.7,
+        "abovePct": 88.3,
+        "vwap": 0.00021113,
+        "vwapDiffPct": -15.1,
         "pocPrice": 0.00020549,
-        "pocPct": 10.2,
+        "pocPct": 10.1,
         "topWalls": [
           {
             "price": 0.00020549,
-            "pct": 10.2,
+            "pct": 10.1,
             "side": "resistance"
           },
           {
             "price": 0.00022412,
-            "pct": 7.5,
+            "pct": 7.4,
             "side": "resistance"
           },
           {
-            "price": 0.00024586,
-            "pct": 6.6,
+            "price": 0.00018065,
+            "pct": 6.9,
             "side": "resistance"
           }
         ]
@@ -148,7 +148,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": 1796904175404,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797099621147,
+      "lastKlineCheckedAt": 1797102026808,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -306,7 +306,7 @@
       "pairAddress": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
       "addedAt": 1796998170116,
       "lastSeenAt": 1796998170116,
-      "lastKlineCheckedAt": 1797098431124,
+      "lastKlineCheckedAt": 1797102024301,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -357,7 +357,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=5.6% VP:weak"
+      "lastPatternNote": "consolidation sd=3.0% VP:weak"
     }
   }
 }
