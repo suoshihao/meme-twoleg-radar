@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:21:06.885Z",
+  "updatedAt": "2026-12-12T19:41:08.287Z",
   "items": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
       "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -87,39 +87,39 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797103264682,
+      "lastKlineCheckedAt": 1797104466085,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 59.7,
+        "vpC": 61.6,
         "vpD": 0,
-        "belowPct": 10.5,
-        "abovePct": 89.5,
-        "vwap": 0.00021119,
-        "vwapDiffPct": -16.2,
+        "belowPct": 11.1,
+        "abovePct": 88.9,
+        "vwap": 0.00021161,
+        "vwapDiffPct": -15.3,
         "pocPrice": 0.00020549,
-        "pocPct": 10.2,
+        "pocPct": 10.5,
         "topWalls": [
           {
             "price": 0.00020549,
-            "pct": 10.2,
+            "pct": 10.5,
             "side": "resistance"
           },
           {
-            "price": 0.00022412,
-            "pct": 7.4,
+            "price": 0.00025517,
+            "pct": 7.8,
             "side": "resistance"
           },
           {
             "price": 0.00018065,
-            "pct": 6.9,
+            "pct": 7.8,
             "side": "resistance"
           }
         ]
       },
-      "lastPatternNote": "拉升倍数不足(1.02x < 1.5x)"
+      "lastPatternNote": "回撤深度不足(24.5% < 25%)"
     },
     "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": {
       "ca": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
@@ -207,7 +207,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797100823040,
+      "lastKlineCheckedAt": 1797104422506,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -306,7 +306,7 @@
       "pairAddress": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
       "addedAt": 1796998170116,
       "lastSeenAt": 1796998170116,
-      "lastKlineCheckedAt": 1797102024301,
+      "lastKlineCheckedAt": 1797104424925,
       "sources": [
         "gecko_trending",
         "gecko_txns"
