@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:01:29.419Z",
+  "updatedAt": "2026-12-13T03:21:29.607Z",
   "items": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
       "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -87,7 +87,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797130887218,
+      "lastKlineCheckedAt": 1797132087406,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -266,7 +266,7 @@
       "drawdownFromPeakPct": 0,
       "lastTriggeredAt": null,
       "isBoosted": false,
-      "lastKlineCheckedAt": 1797130866407,
+      "lastKlineCheckedAt": 1797132066189,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
@@ -306,7 +306,7 @@
       "pairAddress": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
       "addedAt": 1796998170116,
       "lastSeenAt": 1796998170116,
-      "lastKlineCheckedAt": 1797130876812,
+      "lastKlineCheckedAt": 1797132076787,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -334,30 +334,30 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.0012648,
+        "vwap": 0.0013022,
         "vwapDiffPct": -99.9,
-        "pocPrice": 0.00068889,
-        "pocPct": 6.7,
+        "pocPrice": 0.0013465,
+        "pocPct": 6.5,
         "topWalls": [
           {
-            "price": 0.00068889,
-            "pct": 6.7,
-            "side": "resistance"
-          },
-          {
             "price": 0.0013465,
-            "pct": 6,
+            "pct": 6.5,
             "side": "resistance"
           },
           {
             "price": 0.00098781,
-            "pct": 6,
+            "pct": 6.5,
+            "side": "resistance"
+          },
+          {
+            "price": 0.0018248,
+            "pct": 6.3,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.1% VP:weak"
+      "lastPatternNote": "consolidation sd=3.4% VP:weak"
     },
     "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump": {
       "ca": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
@@ -365,7 +365,7 @@
       "pairAddress": "CmNhLREBrAe4h5AjXqmq9uYgX4nAcoGwiwA9GSdLpuL6",
       "addedAt": 1797122411949,
       "lastSeenAt": 1797128411333,
-      "lastKlineCheckedAt": 1797128419941,
+      "lastKlineCheckedAt": 1797132024794,
       "sources": [
         "gecko_txns"
       ],
@@ -388,28 +388,28 @@
         "grade": "single_c",
         "passStrong": false,
         "passSupport": true,
-        "vpC": 92.6,
-        "vpD": 7.4,
-        "belowPct": 95.7,
-        "abovePct": 4.3,
-        "vwap": 0.00093292,
-        "vwapDiffPct": 14.8,
+        "vpC": 94,
+        "vpD": 6,
+        "belowPct": 95.6,
+        "abovePct": 4.4,
+        "vwap": 0.00093696,
+        "vwapDiffPct": 14.7,
         "pocPrice": 0.00093109,
-        "pocPct": 14.2,
+        "pocPct": 14.5,
         "topWalls": [
           {
             "price": 0.00093109,
-            "pct": 14.2,
+            "pct": 14.5,
             "side": "support"
           },
           {
             "price": 0.00089588,
-            "pct": 13.1,
+            "pct": 13.4,
             "side": "support"
           },
           {
             "price": 0.00090762,
-            "pct": 11.5,
+            "pct": 11.8,
             "side": "support"
           }
         ]
@@ -422,24 +422,24 @@
       "symbol": "BEATCAT",
       "pairAddress": "AoDhuwdX8SuoN4UjzLtiwT6PWhWGkd2AbmF2U2KkqcQQ",
       "addedAt": 1797130813653,
-      "lastSeenAt": 1797130813653,
+      "lastSeenAt": 1797132012423,
       "lastKlineCheckedAt": 0,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
       "state": "LEG1_WATCHING",
-      "peakMcapUsd": 673919,
-      "lastMcapUsd": 673919,
-      "liquidityUsd": 66841,
-      "volume24hUsd": 1162876,
-      "turnoverRatio24h": 17.4,
-      "totalHolders": 5034,
-      "top10NonLpPct": 21.59,
+      "peakMcapUsd": 682810,
+      "lastMcapUsd": 682810,
+      "liquidityUsd": 67364,
+      "volume24hUsd": 1177641,
+      "turnoverRatio24h": 17.48,
+      "totalHolders": 5117,
+      "top10NonLpPct": 21.58,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 70.4,
+      "buyRatio1h": 68.5,
       "drawdownFromPeakPct": 0,
       "volumeProfile": null,
       "lastTriggeredAt": null
