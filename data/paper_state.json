@@ -6,32 +6,13 @@
     "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796904175404,
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797244816020
   },
-  "openSignals": [
-    {
-      "id": 5,
-      "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "pairAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "entryTs": 1797244200000,
-      "signalTime": "2026-12-14T10:41:19.533Z",
-      "stage": "consolidation",
-      "entryMcap": 1958436,
-      "entryPrice": 0.0019535502737929996,
-      "stopPrice": 0.001728782534850087,
-      "targetPrice": 0.0024030857516788248,
-      "sdPct": 0.1151,
-      "chipScore": 50,
-      "vpGrade": "strong",
-      "vpC": 73.1,
-      "vpD": 26.9
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 4,
-    "wins": 0,
+    "settled": 5,
+    "wins": 1,
     "partials": 0,
     "losses": 3,
     "expired": 1,
-    "totalR": -3.004
+    "totalR": -1.004
   }
 }
