@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:22:02.361Z",
+  "updatedAt": "2026-12-15T21:42:02.066Z",
   "items": {
     "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump": {
       "ca": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
@@ -779,7 +779,7 @@
       "pairAddress": "BBQ6Y8R1Ss4wnbz3rFcbuNo9FderQ5LURPdrAenR7PgA",
       "addedAt": 1797174015263,
       "lastSeenAt": 1797174015263,
-      "lastKlineCheckedAt": 1797367287035,
+      "lastKlineCheckedAt": 1797370886291,
       "sources": [
         "gecko_txns"
       ],
@@ -836,7 +836,7 @@
       "pairAddress": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
       "addedAt": 1797194412657,
       "lastSeenAt": 1797194412657,
-      "lastKlineCheckedAt": 1797368426155,
+      "lastKlineCheckedAt": 1797370899075,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -859,23 +859,23 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 39.3,
+        "vpC": 52.6,
         "vpD": 0,
-        "belowPct": 1.9,
-        "abovePct": 98.1,
-        "vwap": 0.00032183,
-        "vwapDiffPct": -23.4,
+        "belowPct": 4.9,
+        "abovePct": 95.1,
+        "vwap": 0.00032096,
+        "vwapDiffPct": -19.6,
         "pocPrice": 0.00032824,
-        "pocPct": 13.7,
+        "pocPct": 13.8,
         "topWalls": [
           {
             "price": 0.00032824,
-            "pct": 13.7,
+            "pct": 13.8,
             "side": "resistance"
           },
           {
             "price": 0.00026817,
-            "pct": 8.3,
+            "pct": 8.4,
             "side": "resistance"
           },
           {
@@ -886,7 +886,7 @@
         ]
       },
       "lastTriggeredAt": 1797358812372,
-      "lastPatternNote": "拉升倍数不足(1.32x < 1.5x)"
+      "lastPatternNote": "仍在下探回撤低点（自由落体）"
     },
     "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
       "ca": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
@@ -894,7 +894,7 @@
       "pairAddress": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
       "addedAt": 1797217214240,
       "lastSeenAt": 1797288011512,
-      "lastKlineCheckedAt": 1797363627136,
+      "lastKlineCheckedAt": 1797370823923,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -1011,7 +1011,7 @@
       "pairAddress": "DMrQLfghg2VTDkZ9Qxbepp4fYrnU6JNBP4jPgJqHHUnT",
       "addedAt": 1797230421127,
       "lastSeenAt": 1797232816526,
-      "lastKlineCheckedAt": 1797368467305,
+      "lastKlineCheckedAt": 1797370909601,
       "sources": [
         "gecko_txns"
       ],
@@ -1069,12 +1069,12 @@
       "pairAddress": "GvVyYhRkiFSeT88KhjaQjRRbPY6mCeVksRViv8FKwp7t",
       "addedAt": 1797276016185,
       "lastSeenAt": 1797278412511,
-      "lastKlineCheckedAt": 1797367274419,
+      "lastKlineCheckedAt": 1797370875772,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "FORMING",
+      "state": "LEG1_WATCHING",
       "peakMcapUsd": 197623,
       "lastMcapUsd": 196284,
       "liquidityUsd": 57393,
@@ -1097,7 +1097,7 @@
         "belowPct": 0,
         "abovePct": 100,
         "vwap": 0.00026211,
-        "vwapDiffPct": -99.4,
+        "vwapDiffPct": -99.5,
         "pocPrice": 0.00023488,
         "pocPct": 9.5,
         "topWalls": [
@@ -1119,7 +1119,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=5.9% VP:weak"
+      "lastPatternNote": "拉升倍数不足(1.36x < 1.5x)"
     },
     "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
       "ca": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
@@ -1186,7 +1186,7 @@
       "pairAddress": "EbYamo9t74Pp7wpBei1kdYBq3Veac8GkNgFgAEX1yFG9",
       "addedAt": 1797325215129,
       "lastSeenAt": 1797350416674,
-      "lastKlineCheckedAt": 1797367261602,
+      "lastKlineCheckedAt": 1797370865305,
       "sources": [
         "gecko_txns"
       ],
@@ -1236,7 +1236,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=13.7% VP:weak"
+      "lastPatternNote": "consolidation sd=13.1% VP:weak"
     }
   }
 }
