@@ -1,38 +1,39 @@
 {
-  "nextId": 9,
+  "nextId": 10,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
     "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796904175404,
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797303614225,
-    "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": 1797342013874
+    "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": 1797342013874,
+    "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797358812372
   },
   "openSignals": [
     {
-      "id": 8,
-      "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-      "symbol": "CALYPSO",
-      "pairAddress": "CGYimoYQUVTpcQ8bpsag2nyHdUHEJnxvr2XDtyRb5SBN",
-      "entryTs": 1797341400000,
-      "signalTime": "2026-12-15T13:41:37.417Z",
+      "id": 9,
+      "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+      "symbol": "BEAT",
+      "pairAddress": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "entryTs": 1797358500000,
+      "signalTime": "2026-12-15T18:20:22.754Z",
       "stage": "consolidation",
-      "entryMcap": 783717,
-      "entryPrice": 0.0007167835204526272,
-      "stopPrice": 0.0006086316784980994,
-      "targetPrice": 0.0009330872043616828,
-      "sdPct": 0.1509,
+      "entryMcap": 419873,
+      "entryPrice": 0.0003283996606444024,
+      "stopPrice": 0.0002763416061821769,
+      "targetPrice": 0.0004325157695688534,
+      "sdPct": 0.1585,
       "chipScore": 50,
       "vpGrade": "single_c",
-      "vpC": 96.4,
-      "vpD": 0
+      "vpC": 93.9,
+      "vpD": 1.6
     }
   ],
   "stats": {
-    "settled": 7,
+    "settled": 8,
     "wins": 3,
     "partials": 0,
-    "losses": 3,
+    "losses": 4,
     "expired": 1,
-    "totalR": 2.996
+    "totalR": 1.996
   }
 }
