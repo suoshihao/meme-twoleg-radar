@@ -9,32 +9,13 @@
     "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797358812372,
     "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797421212291
   },
-  "openSignals": [
-    {
-      "id": 11,
-      "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "symbol": "JOB",
-      "pairAddress": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "entryTs": 1797420600000,
-      "signalTime": "2026-12-16T11:41:05.030Z",
-      "stage": "consolidation",
-      "entryMcap": 1827740,
-      "entryPrice": 0.0026870438643673976,
-      "stopPrice": 0.00230424636079229,
-      "targetPrice": 0.003452638871517613,
-      "sdPct": 0.1425,
-      "chipScore": 50,
-      "vpGrade": "strong",
-      "vpC": 50.3,
-      "vpD": 44.1
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 10,
+    "settled": 11,
     "wins": 3,
     "partials": 0,
-    "losses": 6,
+    "losses": 7,
     "expired": 1,
-    "totalR": -0.004
+    "totalR": -1.004
   }
 }
