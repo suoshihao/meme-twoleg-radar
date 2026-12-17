@@ -11,32 +11,13 @@
     "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797483612863,
     "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797486011792
   },
-  "openSignals": [
-    {
-      "id": 13,
-      "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-      "symbol": "ASSTRA",
-      "pairAddress": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi",
-      "entryTs": 1797483600000,
-      "signalTime": "2026-12-17T05:01:16.825Z",
-      "stage": "consolidation",
-      "entryMcap": 645360,
-      "entryPrice": 0.0006704623127764574,
-      "stopPrice": 0.0005785375829235119,
-      "targetPrice": 0.0008543117724823484,
-      "sdPct": 0.1371,
-      "chipScore": 100,
-      "vpGrade": "strong",
-      "vpC": 49.9,
-      "vpD": 37.3
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 13,
-    "wins": 3,
+    "settled": 14,
+    "wins": 4,
     "partials": 0,
     "losses": 9,
     "expired": 1,
-    "totalR": -3.004
+    "totalR": -1.004
   }
 }
