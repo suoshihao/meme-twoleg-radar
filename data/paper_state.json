@@ -1,5 +1,5 @@
 {
-  "nextId": 13,
+  "nextId": 14,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -7,9 +7,29 @@
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797384011764,
     "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": 1797342013874,
     "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797450038618,
-    "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797421212291
+    "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797421212291,
+    "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797483612863
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 13,
+      "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "symbol": "ASSTRA",
+      "pairAddress": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi",
+      "entryTs": 1797483600000,
+      "signalTime": "2026-12-17T05:01:16.825Z",
+      "stage": "consolidation",
+      "entryMcap": 645360,
+      "entryPrice": 0.0006704623127764574,
+      "stopPrice": 0.0005785375829235119,
+      "targetPrice": 0.0008543117724823484,
+      "sdPct": 0.1371,
+      "chipScore": 100,
+      "vpGrade": "strong",
+      "vpC": 49.9,
+      "vpD": 37.3
+    }
+  ],
   "stats": {
     "settled": 12,
     "wins": 3,
