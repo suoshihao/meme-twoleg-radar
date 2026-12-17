@@ -1,72 +1,13 @@
 {
-  "updatedAt": "2026-12-17T02:41:39.092Z",
+  "updatedAt": "2026-12-17T03:01:41.110Z",
   "items": {
-    "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
-      "ca": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
-      "symbol": "SI-01",
-      "pairAddress": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
-      "addedAt": 1797217214240,
-      "lastSeenAt": 1797288011512,
-      "lastKlineCheckedAt": 1797475273899,
-      "sources": [
-        "gecko_txns",
-        "gecko_trending"
-      ],
-      "isBoosted": false,
-      "state": "FORMING",
-      "peakMcapUsd": 1314211,
-      "lastMcapUsd": 183876,
-      "liquidityUsd": 36043,
-      "volume24hUsd": 2969509,
-      "turnoverRatio24h": 82.39,
-      "totalHolders": 12799,
-      "top10NonLpPct": 24.68,
-      "insiderPct": 0,
-      "chipStatus": "PASS_STRONG",
-      "chipScore": 100,
-      "buyRatio1h": 57,
-      "drawdownFromPeakPct": 86,
-      "volumeProfile": {
-        "valid": true,
-        "grade": "weak",
-        "passStrong": false,
-        "passSupport": false,
-        "vpC": 0,
-        "vpD": 0,
-        "belowPct": 0,
-        "abovePct": 100,
-        "vwap": 0.00085769,
-        "vwapDiffPct": -99.8,
-        "pocPrice": 0.00043409,
-        "pocPct": 20.5,
-        "topWalls": [
-          {
-            "price": 0.00043409,
-            "pct": 20.5,
-            "side": "resistance"
-          },
-          {
-            "price": 0.0013453,
-            "pct": 14.7,
-            "side": "resistance"
-          },
-          {
-            "price": 0.00079856,
-            "pct": 14.2,
-            "side": "resistance"
-          }
-        ]
-      },
-      "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=4.2% VP:weak"
-    },
     "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
       "ca": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
       "symbol": "Snowloop",
       "pairAddress": "9gVJrN9UtQ5qkqTwXiU5AimGP2v9mgbGoDBNC7d8V3ZX",
       "addedAt": 1797224413516,
       "lastSeenAt": 1797240023055,
-      "lastKlineCheckedAt": 1797474062385,
+      "lastKlineCheckedAt": 1797476467537,
       "sources": [
         "gecko_txns"
       ],
@@ -240,7 +181,7 @@
       "pairAddress": "6g2xFqrfHWJ8rXRG6vDhUey6vSzZryPuLELzZfDc2CHa",
       "addedAt": 1797284412793,
       "lastSeenAt": 1797322815283,
-      "lastKlineCheckedAt": 1797475286653,
+      "lastKlineCheckedAt": 1797476498908,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -299,7 +240,7 @@
       "pairAddress": "EbYamo9t74Pp7wpBei1kdYBq3Veac8GkNgFgAEX1yFG9",
       "addedAt": 1797325215129,
       "lastSeenAt": 1797350416674,
-      "lastKlineCheckedAt": 1797475263495,
+      "lastKlineCheckedAt": 1797476488480,
       "sources": [
         "gecko_txns"
       ],
@@ -357,7 +298,7 @@
       "pairAddress": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv",
       "addedAt": 1797388810752,
       "lastSeenAt": 1797400816637,
-      "lastKlineCheckedAt": 1797474085629,
+      "lastKlineCheckedAt": 1797476478000,
       "sources": [
         "gecko_txns"
       ],
@@ -441,34 +382,65 @@
       "symbol": "ASSTRA",
       "pairAddress": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi",
       "addedAt": 1797469216992,
-      "lastSeenAt": 1797475211263,
-      "lastKlineCheckedAt": 0,
+      "lastSeenAt": 1797476414436,
+      "lastKlineCheckedAt": 1797476426288,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": true,
       "state": "LEG1_WATCHING",
       "peakMcapUsd": 773032,
-      "lastMcapUsd": 773032,
-      "liquidityUsd": 97979,
-      "volume24hUsd": 1742654,
-      "turnoverRatio24h": 17.79,
-      "totalHolders": 6880,
-      "top10NonLpPct": 18.83,
+      "lastMcapUsd": 735578,
+      "liquidityUsd": 95531,
+      "volume24hUsd": 1837286,
+      "turnoverRatio24h": 19.23,
+      "totalHolders": 7059,
+      "top10NonLpPct": 18.42,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 62.9,
-      "drawdownFromPeakPct": 0,
-      "volumeProfile": null,
-      "lastTriggeredAt": null
+      "buyRatio1h": 63.9,
+      "drawdownFromPeakPct": 4.8,
+      "volumeProfile": {
+        "valid": true,
+        "grade": "strong",
+        "passStrong": true,
+        "passSupport": true,
+        "vpC": 41.8,
+        "vpD": 35.5,
+        "belowPct": 79.8,
+        "abovePct": 20.2,
+        "vwap": 0.00045622,
+        "vwapDiffPct": 67.3,
+        "pocPrice": 0.00071378,
+        "pocPct": 21.5,
+        "topWalls": [
+          {
+            "price": 0.00071378,
+            "pct": 21.5,
+            "side": "support"
+          },
+          {
+            "price": 0.00081377,
+            "pct": 20.2,
+            "side": "resistance"
+          },
+          {
+            "price": 0.000088861,
+            "pct": 13.3,
+            "side": "support"
+          }
+        ]
+      },
+      "lastTriggeredAt": null,
+      "lastPatternNote": "回撤深度不足(12.5% < 25%)"
     },
     "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
       "ca": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
       "symbol": "BROKBTC",
       "pairAddress": "85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC",
       "addedAt": 1797471611734,
-      "lastSeenAt": 1797475211263,
+      "lastSeenAt": 1797476414436,
       "lastKlineCheckedAt": 0,
       "sources": [
         "gecko_txns"
@@ -476,17 +448,17 @@
       "isBoosted": true,
       "state": "LEG1_WATCHING",
       "peakMcapUsd": 794790,
-      "lastMcapUsd": 722656,
-      "liquidityUsd": 55442,
-      "volume24hUsd": 1266402,
-      "turnoverRatio24h": 22.84,
-      "totalHolders": 9304,
-      "top10NonLpPct": 18.8,
+      "lastMcapUsd": 674344,
+      "liquidityUsd": 53434,
+      "volume24hUsd": 1273707,
+      "turnoverRatio24h": 23.84,
+      "totalHolders": 9107,
+      "top10NonLpPct": 18.92,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 84.3,
-      "drawdownFromPeakPct": 9.1,
+      "buyRatio1h": 80.5,
+      "drawdownFromPeakPct": 15.2,
       "volumeProfile": null,
       "lastTriggeredAt": null
     }
