@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:41:40.607Z",
+  "updatedAt": "2026-12-17T01:01:35.562Z",
   "items": {
     "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
       "ca": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
@@ -7,7 +7,7 @@
       "pairAddress": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
       "addedAt": 1797217214240,
       "lastSeenAt": 1797288011512,
-      "lastKlineCheckedAt": 1797468034498,
+      "lastKlineCheckedAt": 1797469262109,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -66,7 +66,7 @@
       "pairAddress": "9gVJrN9UtQ5qkqTwXiU5AimGP2v9mgbGoDBNC7d8V3ZX",
       "addedAt": 1797224413516,
       "lastSeenAt": 1797240023055,
-      "lastKlineCheckedAt": 1797468086347,
+      "lastKlineCheckedAt": 1797469285319,
       "sources": [
         "gecko_txns"
       ],
@@ -240,7 +240,7 @@
       "pairAddress": "6g2xFqrfHWJ8rXRG6vDhUey6vSzZryPuLELzZfDc2CHa",
       "addedAt": 1797284412793,
       "lastSeenAt": 1797322815283,
-      "lastKlineCheckedAt": 1797468075921,
+      "lastKlineCheckedAt": 1797469274889,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -433,6 +433,33 @@
       "chipScore": 100,
       "buyRatio1h": 75.8,
       "drawdownFromPeakPct": 43.4,
+      "volumeProfile": null,
+      "lastTriggeredAt": null
+    },
+    "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
+      "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "symbol": "ASSTRA",
+      "pairAddress": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi",
+      "addedAt": 1797469216992,
+      "lastSeenAt": 1797469216992,
+      "lastKlineCheckedAt": 0,
+      "sources": [
+        "gecko_txns"
+      ],
+      "isBoosted": false,
+      "state": "LEG1_WATCHING",
+      "peakMcapUsd": 305422,
+      "lastMcapUsd": 305422,
+      "liquidityUsd": 59407,
+      "volume24hUsd": 952997,
+      "turnoverRatio24h": 16.04,
+      "totalHolders": 6067,
+      "top10NonLpPct": 24.88,
+      "insiderPct": 0,
+      "chipStatus": "PASS_STRONG",
+      "chipScore": 100,
+      "buyRatio1h": 64.3,
+      "drawdownFromPeakPct": 0,
       "volumeProfile": null,
       "lastTriggeredAt": null
     }
