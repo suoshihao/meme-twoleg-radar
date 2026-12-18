@@ -12,32 +12,13 @@
     "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797486011792,
     "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797624047184
   },
-  "openSignals": [
-    {
-      "id": 15,
-      "ca": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
-      "symbol": "e/opt",
-      "pairAddress": "2bvAvSgzeyPhDHcANU4bqWXhQyDkeUBfsKNysqMRLybz",
-      "entryTs": 1797624000000,
-      "signalTime": "2026-12-18T20:02:02.483Z",
-      "stage": "consolidation",
-      "entryMcap": 228106,
-      "entryPrice": 0.0002312080018363095,
-      "stopPrice": 0.00018827652241905512,
-      "targetPrice": 0.0003170709606708183,
-      "sdPct": 0.1857,
-      "chipScore": 100,
-      "vpGrade": "strong",
-      "vpC": 52.4,
-      "vpD": 41.3
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 14,
+    "settled": 15,
     "wins": 4,
     "partials": 0,
-    "losses": 9,
+    "losses": 10,
     "expired": 1,
-    "totalR": -1.004
+    "totalR": -2.004
   }
 }
