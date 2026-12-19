@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:01:53.710Z",
+  "updatedAt": "2026-12-19T01:21:52.899Z",
   "items": {
     "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": {
       "ca": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
@@ -150,7 +150,7 @@
       "pairAddress": "85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC",
       "addedAt": 1797471611734,
       "lastSeenAt": 1797486011792,
-      "lastKlineCheckedAt": 1797640921637,
+      "lastKlineCheckedAt": 1797643310698,
       "sources": [
         "gecko_txns"
       ],
@@ -499,7 +499,7 @@
       "pairAddress": "A9P2PKMEhmBsZksjZRVwffXTWtukjMxsVtoWZzXMdpoH",
       "addedAt": 1797504015886,
       "lastSeenAt": 1797518411955,
-      "lastKlineCheckedAt": 1797640887145,
+      "lastKlineCheckedAt": 1797643286946,
       "sources": [
         "dex_AI",
         "gecko_txns"
@@ -558,7 +558,7 @@
       "pairAddress": "7r2SQ9Pbs3GLqEF6qcyKoG89hywWsVcEhoqo5h1CpZBf",
       "addedAt": 1797532812709,
       "lastSeenAt": 1797618039798,
-      "lastKlineCheckedAt": 1797639709720,
+      "lastKlineCheckedAt": 1797643263117,
       "sources": [
         "gecko_trending"
       ],
@@ -581,34 +581,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 66.8,
+        "vpC": 63.9,
         "vpD": 0,
-        "belowPct": 29.6,
-        "abovePct": 70.4,
-        "vwap": 0.0036399,
-        "vwapDiffPct": -12.8,
+        "belowPct": 24.8,
+        "abovePct": 75.2,
+        "vwap": 0.0036414,
+        "vwapDiffPct": -14.8,
         "pocPrice": 0.0044302,
-        "pocPct": 9,
+        "pocPct": 9.4,
         "topWalls": [
           {
             "price": 0.0044302,
-            "pct": 9,
-            "side": "resistance"
-          },
-          {
-            "price": 0.0035576,
-            "pct": 6.4,
+            "pct": 9.4,
             "side": "resistance"
           },
           {
             "price": 0.0030923,
-            "pct": 6,
+            "pct": 6.3,
             "side": "support"
+          },
+          {
+            "price": 0.0046047,
+            "pct": 6.2,
+            "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升倍数不足(1.12x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.07x < 1.5x)"
     },
     "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump": {
       "ca": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
@@ -674,12 +674,12 @@
       "pairAddress": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
       "addedAt": 1797586817558,
       "lastSeenAt": 1797586817558,
-      "lastKlineCheckedAt": 1797640898556,
+      "lastKlineCheckedAt": 1797643297392,
       "sources": [
         "gecko_trending"
       ],
       "isBoosted": false,
-      "state": "FORMING",
+      "state": "WINDOW_READY",
       "peakMcapUsd": 1786619,
       "lastMcapUsd": 1786619,
       "liquidityUsd": 131656,
@@ -694,37 +694,37 @@
       "drawdownFromPeakPct": 0,
       "volumeProfile": {
         "valid": true,
-        "grade": "weak",
-        "passStrong": false,
-        "passSupport": false,
-        "vpC": 61.8,
-        "vpD": 12.6,
-        "belowPct": 41.4,
-        "abovePct": 58.6,
-        "vwap": 0.0015591,
-        "vwapDiffPct": -7,
-        "pocPrice": 0.0022078,
-        "pocPct": 8.1,
+        "grade": "strong",
+        "passStrong": true,
+        "passSupport": true,
+        "vpC": 67.3,
+        "vpD": 16.6,
+        "belowPct": 52.5,
+        "abovePct": 47.5,
+        "vwap": 0.0015793,
+        "vwapDiffPct": 0.6,
+        "pocPrice": 0.002211,
+        "pocPct": 8.3,
         "topWalls": [
           {
-            "price": 0.0022078,
-            "pct": 8.1,
+            "price": 0.002211,
+            "pct": 8.3,
             "side": "resistance"
           },
           {
-            "price": 0.0013569,
-            "pct": 7.8,
+            "price": 0.0017236,
+            "pct": 7.9,
+            "side": "resistance"
+          },
+          {
+            "price": 0.0013692,
+            "pct": 6.2,
             "side": "support"
-          },
-          {
-            "price": 0.0017152,
-            "pct": 7.7,
-            "side": "resistance"
           }
         ]
       },
-      "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=10.8% VP:weak"
+      "lastTriggeredAt": 1797643217108,
+      "lastPatternNote": "横盘+VPstrong sd=16.9%"
     },
     "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": {
       "ca": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
@@ -732,12 +732,12 @@
       "pairAddress": "4MuMsXshDf9ZEqcQNDMfjPrhwHMLzWwvTSr7F9wkiNBU",
       "addedAt": 1797596416836,
       "lastSeenAt": 1797610818094,
-      "lastKlineCheckedAt": 1797633662701,
+      "lastKlineCheckedAt": 1797643229631,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "RALLY_OBSERVE",
+      "state": "FORMING",
       "peakMcapUsd": 1445040,
       "lastMcapUsd": 1151763,
       "liquidityUsd": 73488,
@@ -782,7 +782,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升中 sd=14.7% VP:weak"
+      "lastPatternNote": "consolidation sd=6.8% VP:weak"
     },
     "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": {
       "ca": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
@@ -790,7 +790,7 @@
       "pairAddress": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
       "addedAt": 1797603628532,
       "lastSeenAt": 1797621616033,
-      "lastKlineCheckedAt": 1797640862627,
+      "lastKlineCheckedAt": 1797643273565,
       "sources": [
         "gecko_trending"
       ],
@@ -810,15 +810,15 @@
       "drawdownFromPeakPct": 31.6,
       "volumeProfile": {
         "valid": true,
-        "grade": "ok_dual",
+        "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 14.9,
-        "vpD": 16,
-        "belowPct": 31.5,
-        "abovePct": 68.5,
-        "vwap": 0.00026084,
-        "vwapDiffPct": -15.6,
+        "vpC": 16.9,
+        "vpD": 11.3,
+        "belowPct": 29.9,
+        "abovePct": 70.1,
+        "vwap": 0.00026074,
+        "vwapDiffPct": -21.6,
         "pocPrice": 0.00028541,
         "pocPct": 16.2,
         "topWalls": [
@@ -840,7 +840,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "rally sd=35.6% VP:ok_dual"
+      "lastPatternNote": "consolidation sd=10.3% VP:weak"
     },
     "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": {
       "ca": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
@@ -963,7 +963,7 @@
       "symbol": "SI",
       "pairAddress": "wUXk82ooVHrYmF37f48iXVX8WpKkkMuGHL8F1LmNums",
       "addedAt": 1797631218299,
-      "lastSeenAt": 1797642018447,
+      "lastSeenAt": 1797643217108,
       "lastKlineCheckedAt": 1797642111509,
       "sources": [
         "gecko_txns"
@@ -971,17 +971,17 @@
       "isBoosted": false,
       "state": "FORMING",
       "peakMcapUsd": 1374706,
-      "lastMcapUsd": 1246841,
-      "liquidityUsd": 75698,
-      "volume24hUsd": 1431544,
-      "turnoverRatio24h": 18.91,
-      "totalHolders": 10014,
-      "top10NonLpPct": 13.06,
+      "lastMcapUsd": 1108561,
+      "liquidityUsd": 71341,
+      "volume24hUsd": 1452870,
+      "turnoverRatio24h": 20.37,
+      "totalHolders": 10096,
+      "top10NonLpPct": 13.18,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 73.4,
-      "drawdownFromPeakPct": 9.3,
+      "buyRatio1h": 74.5,
+      "drawdownFromPeakPct": 19.4,
       "volumeProfile": {
         "valid": true,
         "grade": "strong",
