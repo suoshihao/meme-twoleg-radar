@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:21:52.892Z",
+  "updatedAt": "2026-12-20T05:42:13.749Z",
   "items": {
     "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": {
       "ca": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
@@ -7,7 +7,7 @@
       "pairAddress": "A9P2PKMEhmBsZksjZRVwffXTWtukjMxsVtoWZzXMdpoH",
       "addedAt": 1797504015886,
       "lastSeenAt": 1797518411955,
-      "lastKlineCheckedAt": 1797744100223,
+      "lastKlineCheckedAt": 1797745321297,
       "sources": [
         "dex_AI",
         "gecko_txns"
@@ -124,7 +124,7 @@
       "pairAddress": "4fgZnCbYArdSiYggErqUacyREYeFhMXn1DEva38rGbRP",
       "addedAt": 1797550811751,
       "lastSeenAt": 1797550811751,
-      "lastKlineCheckedAt": 1797744030023,
+      "lastKlineCheckedAt": 1797745287774,
       "sources": [
         "gecko_txns"
       ],
@@ -182,7 +182,7 @@
       "pairAddress": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
       "addedAt": 1797586817558,
       "lastSeenAt": 1797586817558,
-      "lastKlineCheckedAt": 1797742928589,
+      "lastKlineCheckedAt": 1797745277291,
       "sources": [
         "gecko_trending"
       ],
@@ -205,12 +205,12 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 97.6,
+        "vpC": 68.9,
         "vpD": 0,
-        "belowPct": 29.2,
-        "abovePct": 70.8,
-        "vwap": 0.001477,
-        "vwapDiffPct": -7.2,
+        "belowPct": 2.8,
+        "abovePct": 97.2,
+        "vwap": 0.0014729,
+        "vwapDiffPct": -14.9,
         "pocPrice": 0.0015429,
         "pocPct": 8.7,
         "topWalls": [
@@ -222,7 +222,7 @@
           {
             "price": 0.001339,
             "pct": 7.5,
-            "side": "support"
+            "side": "resistance"
           },
           {
             "price": 0.0016304,
@@ -240,7 +240,7 @@
       "pairAddress": "4MuMsXshDf9ZEqcQNDMfjPrhwHMLzWwvTSr7F9wkiNBU",
       "addedAt": 1797596416836,
       "lastSeenAt": 1797610818094,
-      "lastKlineCheckedAt": 1797742868026,
+      "lastKlineCheckedAt": 1797745265721,
       "sources": [
         "gecko_txns"
       ],
@@ -414,7 +414,7 @@
       "pairAddress": "2bvAvSgzeyPhDHcANU4bqWXhQyDkeUBfsKNysqMRLybz",
       "addedAt": 1797607223661,
       "lastSeenAt": 1797630017699,
-      "lastKlineCheckedAt": 1797744063212,
+      "lastKlineCheckedAt": 1797745298237,
       "sources": [
         "gecko_txns"
       ],
@@ -472,7 +472,7 @@
       "pairAddress": "wUXk82ooVHrYmF37f48iXVX8WpKkkMuGHL8F1LmNums",
       "addedAt": 1797631218299,
       "lastSeenAt": 1797657615749,
-      "lastKlineCheckedAt": 1797739287226,
+      "lastKlineCheckedAt": 1797745234674,
       "sources": [
         "gecko_txns"
       ],
@@ -529,58 +529,58 @@
       "symbol": "LAMPORT",
       "pairAddress": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
       "addedAt": 1797720034934,
-      "lastSeenAt": 1797744018576,
-      "lastKlineCheckedAt": 1797744086483,
+      "lastSeenAt": 1797745223619,
+      "lastKlineCheckedAt": 1797745310859,
       "sources": [
         "gecko_trending"
       ],
       "isBoosted": false,
       "state": "LEG1_WATCHING",
-      "peakMcapUsd": 796811,
-      "lastMcapUsd": 796811,
-      "liquidityUsd": 71050,
-      "volume24hUsd": 722676,
-      "turnoverRatio24h": 10.17,
-      "totalHolders": 4635,
-      "top10NonLpPct": 26.65,
+      "peakMcapUsd": 929068,
+      "lastMcapUsd": 929068,
+      "liquidityUsd": 75468,
+      "volume24hUsd": 815075,
+      "turnoverRatio24h": 10.8,
+      "totalHolders": 4970,
+      "top10NonLpPct": 26.54,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 93,
-      "buyRatio1h": 49.5,
+      "buyRatio1h": 49.9,
       "drawdownFromPeakPct": 0,
       "volumeProfile": {
         "valid": true,
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 15.2,
-        "vpD": 71.1,
-        "belowPct": 97.1,
-        "abovePct": 2.9,
-        "vwap": 0.00039047,
-        "vwapDiffPct": 113.7,
-        "pocPrice": 0.0003564,
-        "pocPct": 18.2,
+        "vpC": 24.4,
+        "vpD": 60,
+        "belowPct": 95.5,
+        "abovePct": 4.5,
+        "vwap": 0.00045623,
+        "vwapDiffPct": 110.8,
+        "pocPrice": 0.00026173,
+        "pocPct": 12.7,
         "topWalls": [
           {
-            "price": 0.0003564,
-            "pct": 18.2,
+            "price": 0.00026173,
+            "pct": 12.7,
             "side": "support"
           },
           {
-            "price": 0.00081628,
-            "pct": 12.3,
+            "price": 0.00081606,
+            "pct": 11,
             "side": "support"
           },
           {
-            "price": 0.00025959,
-            "pct": 11.8,
+            "price": 0.00037259,
+            "pct": 10.9,
             "side": "support"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "回撤深度不足(23.3% < 25%)"
+      "lastPatternNote": "回撤深度不足(12.6% < 25%)"
     },
     "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
       "ca": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
@@ -614,24 +614,24 @@
       "symbol": "GEMINI HEL",
       "pairAddress": "BupsQ5CbmVL5RkSQBe2RbmrKn9U3KzuyKNoHU3fkWd1W",
       "addedAt": 1797742817384,
-      "lastSeenAt": 1797744018576,
+      "lastSeenAt": 1797745223619,
       "lastKlineCheckedAt": 1797744073803,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
       "state": "LEG1_WATCHING",
-      "peakMcapUsd": 570506,
-      "lastMcapUsd": 570506,
-      "liquidityUsd": 129435,
-      "volume24hUsd": 21990050,
-      "turnoverRatio24h": 169.89,
+      "peakMcapUsd": 652616,
+      "lastMcapUsd": 652616,
+      "liquidityUsd": 141079,
+      "volume24hUsd": 23009985,
+      "turnoverRatio24h": 163.1,
       "totalHolders": 2972,
-      "top10NonLpPct": 26.82,
+      "top10NonLpPct": 27.13,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 81,
-      "buyRatio1h": 77.9,
+      "buyRatio1h": 72.9,
       "drawdownFromPeakPct": 0,
       "volumeProfile": {
         "valid": true,
