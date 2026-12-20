@@ -1,5 +1,5 @@
 {
-  "nextId": 17,
+  "nextId": 18,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -11,9 +11,29 @@
     "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797483612863,
     "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797486011792,
     "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797624047184,
-    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797643217108
+    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797643217108,
+    "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797781216816
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 17,
+      "ca": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+      "symbol": "LAMPORT",
+      "pairAddress": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
+      "entryTs": 1797780600000,
+      "signalTime": "2026-12-20T15:41:50.962Z",
+      "stage": "consolidation",
+      "entryMcap": 929068,
+      "entryPrice": 0.0008984716888718554,
+      "stopPrice": 0.000762317980118892,
+      "targetPrice": 0.0011707791063777823,
+      "sdPct": 0.1515,
+      "chipScore": 93,
+      "vpGrade": "strong",
+      "vpC": 23.2,
+      "vpD": 32.4
+    }
+  ],
   "stats": {
     "settled": 16,
     "wins": 4,
