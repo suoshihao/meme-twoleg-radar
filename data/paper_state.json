@@ -1,5 +1,5 @@
 {
-  "nextId": 20,
+  "nextId": 21,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -13,7 +13,7 @@
     "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797624047184,
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797643217108,
     "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797781216816,
-    "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797810016458,
+    "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797836431420,
     "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797825630769
   },
   "openSignals": [
@@ -34,6 +34,24 @@
       "vpGrade": "strong",
       "vpC": 44.7,
       "vpD": 36.2
+    },
+    {
+      "id": 20,
+      "ca": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "symbol": "pixel",
+      "pairAddress": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
+      "entryTs": 1797836400000,
+      "signalTime": "2026-12-21T07:01:52.105Z",
+      "stage": "consolidation",
+      "entryMcap": 270697,
+      "entryPrice": 0.0002784751295440486,
+      "stopPrice": 0.00022568236489120435,
+      "targetPrice": 0.00038406065884973706,
+      "sdPct": 0.1896,
+      "chipScore": 93,
+      "vpGrade": "strong",
+      "vpC": 35.8,
+      "vpD": 64.2
     }
   ],
   "stats": {
