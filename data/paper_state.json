@@ -1,5 +1,5 @@
 {
-  "nextId": 19,
+  "nextId": 20,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -13,9 +13,29 @@
     "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797624047184,
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797643217108,
     "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797781216816,
-    "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797810016458
+    "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797810016458,
+    "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797825630769
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 19,
+      "ca": "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun",
+      "symbol": "SENSE",
+      "pairAddress": "GTL872VUMrWnC34AsQLzctih8Co2FcwD9zpkzY2Y1LQc",
+      "entryTs": 1797825600000,
+      "signalTime": "2026-12-21T04:01:27.725Z",
+      "stage": "consolidation",
+      "entryMcap": 294762,
+      "entryPrice": 0.0006586255683793829,
+      "stopPrice": 0.0005040841078739088,
+      "targetPrice": 0.000967708489390331,
+      "sdPct": 0.2346,
+      "chipScore": 81,
+      "vpGrade": "strong",
+      "vpC": 44.7,
+      "vpD": 36.2
+    }
+  ],
   "stats": {
     "settled": 18,
     "wins": 4,
