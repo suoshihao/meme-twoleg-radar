@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:01:40.691Z",
+  "updatedAt": "2026-12-22T11:21:28.756Z",
   "items": {
     "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": {
       "ca": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
@@ -7,7 +7,7 @@
       "pairAddress": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
       "addedAt": 1797720034934,
       "lastSeenAt": 1797745223619,
-      "lastKlineCheckedAt": 1797937275363,
+      "lastKlineCheckedAt": 1797938473907,
       "sources": [
         "gecko_trending"
       ],
@@ -27,37 +27,37 @@
       "drawdownFromPeakPct": 0,
       "volumeProfile": {
         "valid": true,
-        "grade": "weak",
+        "grade": "ok_dual",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 36,
-        "vpD": 9.1,
-        "belowPct": 29.3,
-        "abovePct": 70.7,
-        "vwap": 0.00054882,
-        "vwapDiffPct": -24.8,
+        "vpC": 34,
+        "vpD": 16.8,
+        "belowPct": 36.1,
+        "abovePct": 63.9,
+        "vwap": 0.00054409,
+        "vwapDiffPct": -16.3,
         "pocPrice": 0.00070291,
-        "pocPct": 10.1,
+        "pocPct": 10.4,
         "topWalls": [
           {
             "price": 0.00070291,
-            "pct": 10.1,
+            "pct": 10.4,
             "side": "resistance"
           },
           {
             "price": 0.00038788,
-            "pct": 6.4,
+            "pct": 6.6,
             "side": "support"
           },
           {
             "price": 0.00029337,
-            "pct": 6.1,
+            "pct": 6.3,
             "side": "support"
           }
         ]
       },
       "lastTriggeredAt": 1797781216816,
-      "lastPatternNote": "拉升倍数不足(1.10x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.09x < 1.5x)"
     },
     "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
       "ca": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
@@ -65,7 +65,7 @@
       "pairAddress": "Dr1mJLGqasC82NzNiqtTikFPGiJEh4zLmquitie9qj6G",
       "addedAt": 1797738014447,
       "lastSeenAt": 1797739218766,
-      "lastKlineCheckedAt": 1797937233881,
+      "lastKlineCheckedAt": 1797938461233,
       "sources": [
         "gecko_txns"
       ],
@@ -123,7 +123,7 @@
       "pairAddress": "BupsQ5CbmVL5RkSQBe2RbmrKn9U3KzuyKNoHU3fkWd1W",
       "addedAt": 1797742817384,
       "lastSeenAt": 1797745223619,
-      "lastKlineCheckedAt": 1797934862630,
+      "lastKlineCheckedAt": 1797938427763,
       "sources": [
         "gecko_txns"
       ],
@@ -181,7 +181,7 @@
       "pairAddress": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
       "addedAt": 1797762013892,
       "lastSeenAt": 1797775231168,
-      "lastKlineCheckedAt": 1797937298490,
+      "lastKlineCheckedAt": 1797938486555,
       "sources": [
         "gecko_trending"
       ],
@@ -413,7 +413,7 @@
       "pairAddress": "8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV",
       "addedAt": 1797855615840,
       "lastSeenAt": 1797878414745,
-      "lastKlineCheckedAt": 1797934885692,
+      "lastKlineCheckedAt": 1797938430248,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -471,7 +471,7 @@
       "symbol": "BANTHROPIC",
       "pairAddress": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
       "addedAt": 1797865220549,
-      "lastSeenAt": 1797937221850,
+      "lastSeenAt": 1797938418094,
       "lastKlineCheckedAt": 1797937285833,
       "sources": [
         "gecko_txns",
@@ -480,17 +480,17 @@
       "isBoosted": false,
       "state": "FORMING",
       "peakMcapUsd": 2553910,
-      "lastMcapUsd": 393291,
-      "liquidityUsd": 43313,
-      "volume24hUsd": 2040811,
-      "turnoverRatio24h": 47.12,
+      "lastMcapUsd": 419871,
+      "liquidityUsd": 44843,
+      "volume24hUsd": 2020829,
+      "turnoverRatio24h": 45.06,
       "totalHolders": 0,
       "top10NonLpPct": 0,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 64.8,
-      "drawdownFromPeakPct": 84.6,
+      "buyRatio1h": 63.5,
+      "drawdownFromPeakPct": 83.6,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
