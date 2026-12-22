@@ -1,5 +1,5 @@
 {
-  "nextId": 22,
+  "nextId": 23,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -14,9 +14,29 @@
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797643217108,
     "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797781216816,
     "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797862816157,
-    "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797825630769
+    "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797825630769,
+    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797960015703
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 22,
+      "ca": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
+      "symbol": "CLANKER",
+      "pairAddress": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8",
+      "entryTs": 1797959700000,
+      "signalTime": "2026-12-22T17:20:25.656Z",
+      "stage": "consolidation",
+      "entryMcap": 705094,
+      "entryPrice": 0.0007142641273566709,
+      "stopPrice": 0.0005576070824467192,
+      "targetPrice": 0.0010275782171765744,
+      "sdPct": 0.2193,
+      "chipScore": 100,
+      "vpGrade": "strong",
+      "vpC": 44,
+      "vpD": 32.6
+    }
+  ],
   "stats": {
     "settled": 21,
     "wins": 5,
