@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:04:50.506Z",
+  "updatedAt": "2026-12-23T04:22:01.833Z",
   "items": {
     "4EaAQNk8PJxP3YYbFYxPkMgQas6W2uGMAHAmzNb8JbcC": {
       "ca": "4EaAQNk8PJxP3YYbFYxPkMgQas6W2uGMAHAmzNb8JbcC",
@@ -65,7 +65,7 @@
       "pairAddress": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
       "addedAt": 1797762013892,
       "lastSeenAt": 1797775231168,
-      "lastKlineCheckedAt": 1797998610887,
+      "lastKlineCheckedAt": 1797999678281,
       "sources": [
         "gecko_trending"
       ],
@@ -123,7 +123,7 @@
       "pairAddress": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF",
       "addedAt": 1797822016224,
       "lastSeenAt": 1797825630769,
-      "lastKlineCheckedAt": 1797998665334,
+      "lastKlineCheckedAt": 1797999709395,
       "sources": [
         "gecko_txns"
       ],
@@ -181,7 +181,7 @@
       "pairAddress": "GTL872VUMrWnC34AsQLzctih8Co2FcwD9zpkzY2Y1LQc",
       "addedAt": 1797823216701,
       "lastSeenAt": 1797846016888,
-      "lastKlineCheckedAt": 1797998654796,
+      "lastKlineCheckedAt": 1797999699033,
       "sources": [
         "gecko_trending"
       ],
@@ -204,12 +204,12 @@
         "grade": "single_c",
         "passStrong": false,
         "passSupport": true,
-        "vpC": 87.4,
-        "vpD": 12.6,
-        "belowPct": 88.1,
-        "abovePct": 11.9,
+        "vpC": 90.1,
+        "vpD": 9.9,
+        "belowPct": 80.5,
+        "abovePct": 19.5,
         "vwap": 0.00059143,
-        "vwapDiffPct": 13.4,
+        "vwapDiffPct": 10.3,
         "pocPrice": 0.00064129,
         "pocPct": 15.9,
         "topWalls": [
@@ -356,7 +356,7 @@
       "pairAddress": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
       "addedAt": 1797865220549,
       "lastSeenAt": 1797972016540,
-      "lastKlineCheckedAt": 1797997299053,
+      "lastKlineCheckedAt": 1797999626732,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -384,30 +384,30 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.0014322,
+        "vwap": 0.0014165,
         "vwapDiffPct": -99.9,
         "pocPrice": 0.002319,
-        "pocPct": 12.7,
+        "pocPct": 11.5,
         "topWalls": [
           {
             "price": 0.002319,
-            "pct": 12.7,
+            "pct": 11.5,
             "side": "resistance"
           },
           {
             "price": 0.0010179,
-            "pct": 9.2,
+            "pct": 9.4,
             "side": "resistance"
           },
           {
             "price": 0.0015872,
-            "pct": 8.4,
+            "pct": 8.6,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "仍在下探回撤低点（自由落体）"
+      "lastPatternNote": "尚未形成有效回升或缩量横盘"
     },
     "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
       "ca": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
@@ -415,7 +415,7 @@
       "pairAddress": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
       "addedAt": 1797944417375,
       "lastSeenAt": 1797960015703,
-      "lastKlineCheckedAt": 1797998642087,
+      "lastKlineCheckedAt": 1797999688658,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -474,7 +474,7 @@
       "pairAddress": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8",
       "addedAt": 1797952827742,
       "lastSeenAt": 1797969618509,
-      "lastKlineCheckedAt": 1797998608480,
+      "lastKlineCheckedAt": 1797999667970,
       "sources": [
         "gecko_txns"
       ],
@@ -590,7 +590,7 @@
       "pairAddress": "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p",
       "addedAt": 1797981635030,
       "lastSeenAt": 1797992418903,
-      "lastKlineCheckedAt": 1797997273731,
+      "lastKlineCheckedAt": 1797999624175,
       "sources": [
         "gecko_txns"
       ],
@@ -617,8 +617,8 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.00053145,
-        "vwapDiffPct": -99.7,
+        "vwap": 0.00053142,
+        "vwapDiffPct": -99.8,
         "pocPrice": 0.00010073,
         "pocPct": 11.2,
         "topWalls": [
@@ -640,7 +640,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "仍在下探回撤低点（自由落体）"
+      "lastPatternNote": "尚未形成有效回升或缩量横盘"
     }
   }
 }
