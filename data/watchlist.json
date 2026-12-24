@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:22:05.481Z",
+  "updatedAt": "2026-12-24T21:42:05.491Z",
   "items": {
     "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
       "ca": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
@@ -182,7 +182,7 @@
       "pairAddress": "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p",
       "addedAt": 1797981635030,
       "lastSeenAt": 1797992418903,
-      "lastKlineCheckedAt": 1798147225277,
+      "lastKlineCheckedAt": 1798148468878,
       "sources": [
         "gecko_txns"
       ],
@@ -240,7 +240,7 @@
       "pairAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
       "addedAt": 1798029614900,
       "lastSeenAt": 1798029614900,
-      "lastKlineCheckedAt": 1798147227721,
+      "lastKlineCheckedAt": 1798148479319,
       "sources": [
         "gecko_txns"
       ],
@@ -298,7 +298,7 @@
       "pairAddress": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
       "addedAt": 1798040422689,
       "lastSeenAt": 1798068016340,
-      "lastKlineCheckedAt": 1798147279331,
+      "lastKlineCheckedAt": 1798148500241,
       "sources": [
         "gecko_trending"
       ],
@@ -321,23 +321,23 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 51.2,
+        "vpC": 28.8,
         "vpD": 0,
-        "belowPct": 9.6,
-        "abovePct": 90.4,
-        "vwap": 0.00021019,
-        "vwapDiffPct": -25.2,
+        "belowPct": 8.5,
+        "abovePct": 91.5,
+        "vwap": 0.00020965,
+        "vwapDiffPct": -30,
         "pocPrice": 0.00019229,
-        "pocPct": 15.3,
+        "pocPct": 15.4,
         "topWalls": [
           {
             "price": 0.00019229,
-            "pct": 15.3,
+            "pct": 15.4,
             "side": "resistance"
           },
           {
             "price": 0.00014254,
-            "pct": 7.7,
+            "pct": 7.8,
             "side": "support"
           },
           {
@@ -348,7 +348,7 @@
         ]
       },
       "lastTriggeredAt": 1798057217441,
-      "lastPatternNote": "consolidation sd=11.0% VP:weak"
+      "lastPatternNote": "consolidation sd=3.0% VP:weak"
     },
     "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump": {
       "ca": "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump",
@@ -356,7 +356,7 @@
       "pairAddress": "EaZhS83RH86rPdvQKS86CQCKCeKhsRrkWYCHzF2G14Gr",
       "addedAt": 1798041620513,
       "lastSeenAt": 1798041620513,
-      "lastKlineCheckedAt": 1798143661796,
+      "lastKlineCheckedAt": 1798148425199,
       "sources": [
         "dex_cat"
       ],
@@ -414,7 +414,7 @@
       "pairAddress": "2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy",
       "addedAt": 1798060815553,
       "lastSeenAt": 1798063218733,
-      "lastKlineCheckedAt": 1798147289744,
+      "lastKlineCheckedAt": 1798148510650,
       "sources": [
         "gecko_txns"
       ],
@@ -530,7 +530,7 @@
       "pairAddress": "GYuB8p21Y2ZrKwtGZa3jpSRQvdQGH6wcqDKcpDTGXqX1",
       "addedAt": 1798087219494,
       "lastSeenAt": 1798105216964,
-      "lastKlineCheckedAt": 1798143697601,
+      "lastKlineCheckedAt": 1798148427589,
       "sources": [
         "gecko_txns"
       ],
@@ -553,34 +553,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 0,
+        "vpC": 0.1,
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.080598,
+        "vwap": 0.079313,
         "vwapDiffPct": -100,
         "pocPrice": 0.091266,
-        "pocPct": 38,
+        "pocPct": 38.6,
         "topWalls": [
           {
             "price": 0.091266,
-            "pct": 38,
+            "pct": 38.6,
             "side": "resistance"
           },
           {
             "price": 0.013829,
-            "pct": 13.7,
+            "pct": 13.9,
             "side": "resistance"
           },
           {
             "price": 0.0027667,
-            "pct": 13.4,
+            "pct": 13.6,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升倍数不足(1.29x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.25x < 1.5x)"
     },
     "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": {
       "ca": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
@@ -588,7 +588,7 @@
       "pairAddress": "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi",
       "addedAt": 1798090816307,
       "lastSeenAt": 1798113619201,
-      "lastKlineCheckedAt": 1798147268919,
+      "lastKlineCheckedAt": 1798148489770,
       "sources": [
         "gecko_txns"
       ],
@@ -646,7 +646,7 @@
       "pairAddress": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx",
       "addedAt": 1798093216657,
       "lastSeenAt": 1798126814459,
-      "lastKlineCheckedAt": 1798147310607,
+      "lastKlineCheckedAt": 1798148523290,
       "sources": [
         "gecko_txns"
       ],
@@ -696,14 +696,14 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "尚未形成有效回升或缩量横盘"
+      "lastPatternNote": "仍在下探回撤低点（自由落体）"
     },
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
       "ca": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
       "symbol": "QSOLC",
       "pairAddress": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
       "addedAt": 1798105820969,
-      "lastSeenAt": 1798147215465,
+      "lastSeenAt": 1798148415454,
       "lastKlineCheckedAt": 1798147323281,
       "sources": [
         "gecko_txns",
@@ -712,17 +712,17 @@
       "isBoosted": false,
       "state": "PULLBACK_WAIT",
       "peakMcapUsd": 1144379,
-      "lastMcapUsd": 525713,
-      "liquidityUsd": 70298,
-      "volume24hUsd": 3182103,
-      "turnoverRatio24h": 45.27,
-      "totalHolders": 11616,
-      "top10NonLpPct": 12.99,
+      "lastMcapUsd": 224953,
+      "liquidityUsd": 45747,
+      "volume24hUsd": 3290891,
+      "turnoverRatio24h": 71.94,
+      "totalHolders": 11402,
+      "top10NonLpPct": 16.23,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 70.2,
-      "drawdownFromPeakPct": 54.1,
+      "buyRatio1h": 68.5,
+      "drawdownFromPeakPct": 80.3,
       "volumeProfile": {
         "valid": true,
         "grade": "weak",
