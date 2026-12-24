@@ -19,32 +19,13 @@
     "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798057217441,
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593
   },
-  "openSignals": [
-    {
-      "id": 24,
-      "ca": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-      "symbol": "QSOLC",
-      "pairAddress": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
-      "entryTs": 1798110900000,
-      "signalTime": "2026-12-24T11:20:50.768Z",
-      "stage": "consolidation",
-      "entryMcap": 1004795,
-      "entryPrice": 0.0010049795588972343,
-      "stopPrice": 0.0008576672066092287,
-      "targetPrice": 0.0012996042634732454,
-      "sdPct": 0.1466,
-      "chipScore": 100,
-      "vpGrade": "strong",
-      "vpC": 29.7,
-      "vpD": 50.8
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 23,
+    "settled": 24,
     "wins": 6,
     "partials": 0,
-    "losses": 16,
+    "losses": 17,
     "expired": 1,
-    "totalR": -4.004
+    "totalR": -5.004
   }
 }
