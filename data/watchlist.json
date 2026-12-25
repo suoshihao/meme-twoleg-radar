@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:42:03.405Z",
+  "updatedAt": "2026-12-25T09:01:41.460Z",
   "items": {
     "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
       "ca": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
@@ -182,7 +182,7 @@
       "pairAddress": "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p",
       "addedAt": 1797981635030,
       "lastSeenAt": 1797992418903,
-      "lastKlineCheckedAt": 1798185662131,
+      "lastKlineCheckedAt": 1798189226049,
       "sources": [
         "gecko_txns"
       ],
@@ -240,7 +240,7 @@
       "pairAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
       "addedAt": 1798029614900,
       "lastSeenAt": 1798029614900,
-      "lastKlineCheckedAt": 1798188077473,
+      "lastKlineCheckedAt": 1798189299259,
       "sources": [
         "gecko_txns"
       ],
@@ -414,7 +414,7 @@
       "pairAddress": "2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy",
       "addedAt": 1798060815553,
       "lastSeenAt": 1798063218733,
-      "lastKlineCheckedAt": 1798187330388,
+      "lastKlineCheckedAt": 1798189274054,
       "sources": [
         "gecko_txns"
       ],
@@ -472,7 +472,7 @@
       "pairAddress": "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7",
       "addedAt": 1798083614130,
       "lastSeenAt": 1798090816307,
-      "lastKlineCheckedAt": 1798187307113,
+      "lastKlineCheckedAt": 1798189261481,
       "sources": [
         "gecko_txns"
       ],
@@ -588,7 +588,7 @@
       "pairAddress": "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi",
       "addedAt": 1798090816307,
       "lastSeenAt": 1798113619201,
-      "lastKlineCheckedAt": 1798185674773,
+      "lastKlineCheckedAt": 1798189228378,
       "sources": [
         "gecko_txns"
       ],
@@ -638,7 +638,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=8.2% VP:weak"
+      "lastPatternNote": "consolidation sd=6.4% VP:weak"
     },
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
       "ca": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
@@ -704,7 +704,7 @@
       "pairAddress": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
       "addedAt": 1798105820969,
       "lastSeenAt": 1798161639957,
-      "lastKlineCheckedAt": 1798188025981,
+      "lastKlineCheckedAt": 1798189286633,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -734,11 +734,11 @@
         "abovePct": 100,
         "vwap": 0.00070581,
         "vwapDiffPct": -99.8,
-        "pocPrice": 0.00033239,
+        "pocPrice": 0.00033238,
         "pocPct": 11.9,
         "topWalls": [
           {
-            "price": 0.00033239,
+            "price": 0.00033238,
             "pct": 11.9,
             "side": "resistance"
           },
@@ -820,7 +820,7 @@
       "symbol": "ZOGE",
       "pairAddress": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
       "addedAt": 1798153225854,
-      "lastSeenAt": 1798188015505,
+      "lastSeenAt": 1798189217836,
       "lastKlineCheckedAt": 1798187296612,
       "sources": [
         "gecko_trending"
@@ -828,17 +828,17 @@
       "isBoosted": true,
       "state": "LEG1_WATCHING",
       "peakMcapUsd": 1690440,
-      "lastMcapUsd": 1690440,
-      "liquidityUsd": 90675,
-      "volume24hUsd": 176875,
-      "turnoverRatio24h": 1.95,
-      "totalHolders": 17965,
-      "top10NonLpPct": 25.38,
+      "lastMcapUsd": 1604543,
+      "liquidityUsd": 88595,
+      "volume24hUsd": 179002,
+      "turnoverRatio24h": 2.02,
+      "totalHolders": 17967,
+      "top10NonLpPct": 25.46,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 93,
-      "buyRatio1h": 73.4,
-      "drawdownFromPeakPct": 0,
+      "buyRatio1h": 73.3,
+      "drawdownFromPeakPct": 5.1,
       "volumeProfile": {
         "valid": true,
         "grade": "single_c",
