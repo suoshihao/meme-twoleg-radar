@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:15:02.909Z",
+  "updatedAt": "2026-12-26T14:21:49.884Z",
   "items": {
     "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
       "ca": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
@@ -239,7 +239,7 @@
       "pairAddress": "GYuB8p21Y2ZrKwtGZa3jpSRQvdQGH6wcqDKcpDTGXqX1",
       "addedAt": 1798087219494,
       "lastSeenAt": 1798105216964,
-      "lastKlineCheckedAt": 1798293699224,
+      "lastKlineCheckedAt": 1798294874278,
       "sources": [
         "gecko_txns"
       ],
@@ -355,7 +355,7 @@
       "pairAddress": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx",
       "addedAt": 1798093216657,
       "lastSeenAt": 1798126814459,
-      "lastKlineCheckedAt": 1798294429678,
+      "lastKlineCheckedAt": 1798294897438,
       "sources": [
         "gecko_txns"
       ],
@@ -472,7 +472,7 @@
       "pairAddress": "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ",
       "addedAt": 1798152014810,
       "lastSeenAt": 1798158031370,
-      "lastKlineCheckedAt": 1798294427342,
+      "lastKlineCheckedAt": 1798294886978,
       "sources": [
         "gecko_txns"
       ],
@@ -705,7 +705,7 @@
       "pairAddress": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
       "addedAt": 1798206015733,
       "lastSeenAt": 1798256427638,
-      "lastKlineCheckedAt": 1798291321493,
+      "lastKlineCheckedAt": 1798294828421,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -764,7 +764,7 @@
       "pairAddress": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
       "addedAt": 1798214200479,
       "lastSeenAt": 1798226415063,
-      "lastKlineCheckedAt": 1798291267182,
+      "lastKlineCheckedAt": 1798294826051,
       "sources": [
         "gecko_txns"
       ],
@@ -814,7 +814,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.3% VP:weak"
+      "lastPatternNote": "consolidation sd=3.0% VP:weak"
     },
     "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": {
       "ca": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
@@ -879,58 +879,58 @@
       "symbol": "ARRAKEEN",
       "pairAddress": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
       "addedAt": 1798290036314,
-      "lastSeenAt": 1798294419056,
-      "lastKlineCheckedAt": 1798293673897,
+      "lastSeenAt": 1798294816655,
+      "lastKlineCheckedAt": 1798294861614,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
       "state": "FORMING",
       "peakMcapUsd": 1918478,
-      "lastMcapUsd": 1918478,
-      "liquidityUsd": 94403,
-      "volume24hUsd": 1561737,
-      "turnoverRatio24h": 16.54,
-      "totalHolders": 9241,
-      "top10NonLpPct": 16.97,
+      "lastMcapUsd": 1453634,
+      "liquidityUsd": 82065,
+      "volume24hUsd": 1578548,
+      "turnoverRatio24h": 19.24,
+      "totalHolders": 9261,
+      "top10NonLpPct": 17.34,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
-      "buyRatio1h": 74.9,
-      "drawdownFromPeakPct": 0,
+      "buyRatio1h": 75.9,
+      "drawdownFromPeakPct": 24.2,
       "volumeProfile": {
         "valid": true,
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 44.8,
-        "vpD": 54.3,
-        "belowPct": 89.9,
-        "abovePct": 10.1,
-        "vwap": 0.0010733,
-        "vwapDiffPct": 57.7,
+        "vpC": 62,
+        "vpD": 37.2,
+        "belowPct": 71.2,
+        "abovePct": 28.8,
+        "vwap": 0.0010935,
+        "vwapDiffPct": 41.1,
         "pocPrice": 0.00047665,
-        "pocPct": 38.5,
+        "pocPct": 37.2,
         "topWalls": [
           {
             "price": 0.00047665,
-            "pct": 38.5,
+            "pct": 37.2,
             "side": "support"
           },
           {
             "price": 0.0012153,
-            "pct": 15.8,
+            "pct": 15.2,
             "side": "support"
           },
           {
             "price": 0.0016462,
-            "pct": 11.5,
-            "side": "support"
+            "pct": 13.9,
+            "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "rally sd=40.9% VP:strong"
+      "lastPatternNote": "rally sd=28.4% VP:strong"
     }
   }
 }
