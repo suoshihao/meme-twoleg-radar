@@ -20,50 +20,13 @@
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593,
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935
   },
-  "openSignals": [
-    {
-      "id": 25,
-      "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "symbol": "ZOGE",
-      "pairAddress": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-      "entryTs": 1798208100000,
-      "signalTime": "2026-12-25T14:21:08.182Z",
-      "stage": "consolidation",
-      "entryMcap": 1594118,
-      "entryPrice": 0.0016007482090738216,
-      "stopPrice": 0.0014146078257314817,
-      "targetPrice": 0.0019730289757585013,
-      "sdPct": 0.1163,
-      "chipScore": 93,
-      "vpGrade": "single_c",
-      "vpC": 92.5,
-      "vpD": 7.5
-    },
-    {
-      "id": 26,
-      "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "symbol": "ZOGE",
-      "pairAddress": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-      "entryTs": 1798245000000,
-      "signalTime": "2026-12-26T00:40:26.320Z",
-      "stage": "consolidation",
-      "entryMcap": 1627498,
-      "entryPrice": 0.001654738922596484,
-      "stopPrice": 0.0014888292600362487,
-      "targetPrice": 0.001986558247716955,
-      "sdPct": 0.1003,
-      "chipScore": 93,
-      "vpGrade": "single_c",
-      "vpC": 96.6,
-      "vpD": 3.4
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 24,
-    "wins": 6,
+    "settled": 26,
+    "wins": 8,
     "partials": 0,
     "losses": 17,
     "expired": 1,
-    "totalR": -5.004
+    "totalR": -1.004
   }
 }
