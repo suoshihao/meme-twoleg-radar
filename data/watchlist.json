@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:02:16.620Z",
+  "updatedAt": "2026-12-26T09:22:05.097Z",
   "items": {
     "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
       "ca": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
@@ -7,7 +7,7 @@
       "pairAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
       "addedAt": 1798029614900,
       "lastSeenAt": 1798029614900,
-      "lastKlineCheckedAt": 1798273242544,
+      "lastKlineCheckedAt": 1798276826728,
       "sources": [
         "gecko_txns"
       ],
@@ -65,7 +65,7 @@
       "pairAddress": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
       "addedAt": 1798040422689,
       "lastSeenAt": 1798068016340,
-      "lastKlineCheckedAt": 1798275644435,
+      "lastKlineCheckedAt": 1798276910080,
       "sources": [
         "gecko_trending"
       ],
@@ -88,34 +88,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 79.8,
+        "vpC": 77.6,
         "vpD": 0,
-        "belowPct": 23.4,
-        "abovePct": 76.6,
-        "vwap": 0.00017248,
-        "vwapDiffPct": -10.2,
+        "belowPct": 22.1,
+        "abovePct": 77.9,
+        "vwap": 0.00017283,
+        "vwapDiffPct": -11.4,
         "pocPrice": 0.00017156,
-        "pocPct": 13.8,
+        "pocPct": 13.3,
         "topWalls": [
           {
             "price": 0.00017156,
-            "pct": 13.8,
-            "side": "resistance"
-          },
-          {
-            "price": 0.00016393,
-            "pct": 9,
+            "pct": 13.3,
             "side": "resistance"
           },
           {
             "price": 0.00021486,
-            "pct": 8.4,
+            "pct": 8.9,
             "side": "resistance"
+          },
+          {
+            "price": 0.0001461,
+            "pct": 5.8,
+            "side": "support"
           }
         ]
       },
       "lastTriggeredAt": 1798057217441,
-      "lastPatternNote": "拉升倍数不足(1.29x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.23x < 1.5x)"
     },
     "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump": {
       "ca": "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump",
@@ -123,7 +123,7 @@
       "pairAddress": "EaZhS83RH86rPdvQKS86CQCKCeKhsRrkWYCHzF2G14Gr",
       "addedAt": 1798041620513,
       "lastSeenAt": 1798041620513,
-      "lastKlineCheckedAt": 1798272030804,
+      "lastKlineCheckedAt": 1798276824298,
       "sources": [
         "dex_cat"
       ],
@@ -239,7 +239,7 @@
       "pairAddress": "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7",
       "addedAt": 1798083614130,
       "lastSeenAt": 1798090816307,
-      "lastKlineCheckedAt": 1798274486941,
+      "lastKlineCheckedAt": 1798276878538,
       "sources": [
         "gecko_txns"
       ],
@@ -355,7 +355,7 @@
       "pairAddress": "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi",
       "addedAt": 1798090816307,
       "lastSeenAt": 1798113619201,
-      "lastKlineCheckedAt": 1798274509938,
+      "lastKlineCheckedAt": 1798276899543,
       "sources": [
         "gecko_txns"
       ],
@@ -413,7 +413,7 @@
       "pairAddress": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx",
       "addedAt": 1798093216657,
       "lastSeenAt": 1798126814459,
-      "lastKlineCheckedAt": 1798274476550,
+      "lastKlineCheckedAt": 1798276868066,
       "sources": [
         "gecko_txns"
       ],
@@ -471,7 +471,7 @@
       "pairAddress": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
       "addedAt": 1798105820969,
       "lastSeenAt": 1798161639957,
-      "lastKlineCheckedAt": 1798275685828,
+      "lastKlineCheckedAt": 1798276922897,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -522,7 +522,7 @@
         ]
       },
       "lastTriggeredAt": 1798111239593,
-      "lastPatternNote": "仍在下探回撤低点（自由落体）"
+      "lastPatternNote": "尚未形成有效回升或缩量横盘"
     },
     "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
       "ca": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -822,7 +822,7 @@
       "pairAddress": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
       "addedAt": 1798214200479,
       "lastSeenAt": 1798226415063,
-      "lastKlineCheckedAt": 1798274497327,
+      "lastKlineCheckedAt": 1798276889018,
       "sources": [
         "gecko_txns"
       ],
