@@ -1,5 +1,5 @@
 {
-  "nextId": 26,
+  "nextId": 27,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -18,7 +18,7 @@
     "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797960015703,
     "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798057217441,
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593,
-    "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798208435115
+    "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935
   },
   "openSignals": [
     {
@@ -38,6 +38,24 @@
       "vpGrade": "single_c",
       "vpC": 92.5,
       "vpD": 7.5
+    },
+    {
+      "id": 26,
+      "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "symbol": "ZOGE",
+      "pairAddress": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+      "entryTs": 1798245000000,
+      "signalTime": "2026-12-26T00:40:26.320Z",
+      "stage": "consolidation",
+      "entryMcap": 1627498,
+      "entryPrice": 0.001654738922596484,
+      "stopPrice": 0.0014888292600362487,
+      "targetPrice": 0.001986558247716955,
+      "sdPct": 0.1003,
+      "chipScore": 93,
+      "vpGrade": "single_c",
+      "vpC": 96.6,
+      "vpD": 3.4
     }
   ],
   "stats": {
