@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:02:02.034Z",
+  "updatedAt": "2026-12-26T07:18:53.594Z",
   "items": {
     "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
       "ca": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
@@ -123,7 +123,7 @@
       "pairAddress": "EaZhS83RH86rPdvQKS86CQCKCeKhsRrkWYCHzF2G14Gr",
       "addedAt": 1798041620513,
       "lastSeenAt": 1798041620513,
-      "lastKlineCheckedAt": 1798267276497,
+      "lastKlineCheckedAt": 1798269485089,
       "sources": [
         "dex_cat"
       ],
@@ -181,7 +181,7 @@
       "pairAddress": "2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy",
       "addedAt": 1798060815553,
       "lastSeenAt": 1798063218733,
-      "lastKlineCheckedAt": 1798266025884,
+      "lastKlineCheckedAt": 1798269443851,
       "sources": [
         "gecko_txns"
       ],
@@ -231,7 +231,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=5.3% VP:weak"
+      "lastPatternNote": "consolidation sd=3.0% VP:weak"
     },
     "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
       "ca": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
@@ -239,12 +239,12 @@
       "pairAddress": "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7",
       "addedAt": 1798083614130,
       "lastSeenAt": 1798090816307,
-      "lastKlineCheckedAt": 1798267297223,
+      "lastKlineCheckedAt": 1798269506018,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "FORMING",
+      "state": "LEG1_WATCHING",
       "peakMcapUsd": 238874,
       "lastMcapUsd": 192766,
       "liquidityUsd": 47126,
@@ -277,7 +277,7 @@
             "side": "resistance"
           },
           {
-            "price": 0.000069684,
+            "price": 0.000069675,
             "pct": 9.4,
             "side": "resistance"
           },
@@ -289,7 +289,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.5% VP:weak"
+      "lastPatternNote": "仍在下探回撤低点（自由落体）"
     },
     "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump": {
       "ca": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump",
@@ -355,12 +355,12 @@
       "pairAddress": "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi",
       "addedAt": 1798090816307,
       "lastSeenAt": 1798113619201,
-      "lastKlineCheckedAt": 1798264874186,
+      "lastKlineCheckedAt": 1798269441455,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "FORMING",
+      "state": "LEG1_WATCHING",
       "peakMcapUsd": 210758,
       "lastMcapUsd": 173994,
       "liquidityUsd": 42553,
@@ -383,7 +383,7 @@
         "belowPct": 0,
         "abovePct": 100,
         "vwap": 0.00016122,
-        "vwapDiffPct": -99.1,
+        "vwapDiffPct": -99.2,
         "pocPrice": 0.00019657,
         "pocPct": 16.4,
         "topWalls": [
@@ -393,19 +393,19 @@
             "side": "resistance"
           },
           {
-            "price": 0.00016335,
+            "price": 0.00016334,
             "pct": 16.2,
             "side": "resistance"
           },
           {
-            "price": 0.0001052,
+            "price": 0.00010519,
             "pct": 12.1,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.0% VP:weak"
+      "lastPatternNote": "仍在下探回撤低点（自由落体）"
     },
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
       "ca": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
@@ -530,7 +530,7 @@
       "pairAddress": "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ",
       "addedAt": 1798152014810,
       "lastSeenAt": 1798158031370,
-      "lastKlineCheckedAt": 1798268463465,
+      "lastKlineCheckedAt": 1798269531393,
       "sources": [
         "gecko_txns"
       ],
@@ -646,7 +646,7 @@
       "pairAddress": "7AV1VaBuvP2p6KK9xgb2Me9NMcoveP9ZUPMUNaNmaZ5q",
       "addedAt": 1798162815537,
       "lastSeenAt": 1798173616316,
-      "lastKlineCheckedAt": 1798268430076,
+      "lastKlineCheckedAt": 1798269518734,
       "sources": [
         "gecko_txns"
       ],
@@ -822,7 +822,7 @@
       "pairAddress": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
       "addedAt": 1798214200479,
       "lastSeenAt": 1798226415063,
-      "lastKlineCheckedAt": 1798267286851,
+      "lastKlineCheckedAt": 1798269495557,
       "sources": [
         "gecko_txns"
       ],
