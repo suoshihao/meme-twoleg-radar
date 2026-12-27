@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:02:05.519Z",
+  "updatedAt": "2026-12-27T06:22:02.932Z",
   "items": {
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
       "ca": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
@@ -7,7 +7,7 @@
       "pairAddress": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx",
       "addedAt": 1798093216657,
       "lastSeenAt": 1798126814459,
-      "lastKlineCheckedAt": 1798347697554,
+      "lastKlineCheckedAt": 1798352422414,
       "sources": [
         "gecko_txns"
       ],
@@ -65,7 +65,7 @@
       "pairAddress": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
       "addedAt": 1798105820969,
       "lastSeenAt": 1798161639957,
-      "lastKlineCheckedAt": 1798351279206,
+      "lastKlineCheckedAt": 1798352497729,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -93,30 +93,30 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.00067003,
+        "vwap": 0.0006649,
         "vwapDiffPct": -99.7,
         "pocPrice": 0.00099385,
-        "pocPct": 14.6,
+        "pocPct": 14.9,
         "topWalls": [
           {
             "price": 0.00099385,
-            "pct": 14.6,
+            "pct": 14.9,
             "side": "resistance"
           },
           {
             "price": 0.001038,
-            "pct": 13.1,
+            "pct": 13.4,
             "side": "resistance"
           },
           {
             "price": 0.00019999,
-            "pct": 8.1,
+            "pct": 8.3,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": 1798111239593,
-      "lastPatternNote": "拉升倍数不足(1.25x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.47x < 1.5x)"
     },
     "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
       "ca": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -124,7 +124,7 @@
       "pairAddress": "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ",
       "addedAt": 1798152014810,
       "lastSeenAt": 1798158031370,
-      "lastKlineCheckedAt": 1798351268751,
+      "lastKlineCheckedAt": 1798352487204,
       "sources": [
         "gecko_txns"
       ],
@@ -151,7 +151,7 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.00083819,
+        "vwap": 0.00083818,
         "vwapDiffPct": -99.8,
         "pocPrice": 0.0013303,
         "pocPct": 14.5,
@@ -174,7 +174,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=5.4% VP:weak"
+      "lastPatternNote": "consolidation sd=9.5% VP:weak"
     },
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
       "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -357,7 +357,7 @@
       "pairAddress": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
       "addedAt": 1798206015733,
       "lastSeenAt": 1798256427638,
-      "lastKlineCheckedAt": 1798351300135,
+      "lastKlineCheckedAt": 1798352510475,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -408,7 +408,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=7.7% VP:weak"
+      "lastPatternNote": "consolidation sd=7.2% VP:weak"
     },
     "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
       "ca": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
@@ -416,7 +416,7 @@
       "pairAddress": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
       "addedAt": 1798214200479,
       "lastSeenAt": 1798226415063,
-      "lastKlineCheckedAt": 1798351227497,
+      "lastKlineCheckedAt": 1798352476772,
       "sources": [
         "gecko_txns"
       ],
@@ -474,7 +474,7 @@
       "pairAddress": "2xk2wpHMSFhe6fhVVHDRf9im5HcUKyRX6vSxWF6HmKpE",
       "addedAt": 1798258814567,
       "lastSeenAt": 1798258814567,
-      "lastKlineCheckedAt": 1798351225091,
+      "lastKlineCheckedAt": 1798352466359,
       "sources": [
         "gecko_trending"
       ],
@@ -591,7 +591,7 @@
       "pairAddress": "2qo53CVRAGz2ZQkgY78FHNitURpBg1rwMcQYkPhuxfNy",
       "addedAt": 1798303215540,
       "lastSeenAt": 1798336818753,
-      "lastKlineCheckedAt": 1798348899437,
+      "lastKlineCheckedAt": 1798352424804,
       "sources": [
         "gecko_txns"
       ],
