@@ -21,32 +21,13 @@
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282
   },
-  "openSignals": [
-    {
-      "id": 27,
-      "ca": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "pairAddress": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
-      "entryTs": 1798484400000,
-      "signalTime": "2026-12-28T19:01:01.619Z",
-      "stage": "consolidation",
-      "entryMcap": 2762830,
-      "entryPrice": 0.002764296783047498,
-      "stopPrice": 0.0022059340575765374,
-      "targetPrice": 0.0038810222339894186,
-      "sdPct": 0.202,
-      "chipScore": 100,
-      "vpGrade": "single_d",
-      "vpC": 7.6,
-      "vpD": 55.1
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 27,
-    "wins": 8,
+    "settled": 28,
+    "wins": 9,
     "partials": 0,
     "losses": 18,
     "expired": 1,
-    "totalR": -2.004
+    "totalR": -0.004
   }
 }
