@@ -1,5 +1,5 @@
 {
-  "nextId": 28,
+  "nextId": 29,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -19,7 +19,7 @@
     "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798057217441,
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593,
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935,
-    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798484417350
+    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282
   },
   "openSignals": [
     {
@@ -39,6 +39,24 @@
       "vpGrade": "single_d",
       "vpC": 7.6,
       "vpD": 55.1
+    },
+    {
+      "id": 28,
+      "ca": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
+      "symbol": "MEOWZILLA",
+      "pairAddress": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
+      "entryTs": 1798516800000,
+      "signalTime": "2026-12-29T04:00:26.350Z",
+      "stage": "consolidation",
+      "entryMcap": 2632217,
+      "entryPrice": 0.0026214758772596563,
+      "stopPrice": 0.00231541160174071,
+      "targetPrice": 0.0032336044282975486,
+      "sdPct": 0.1168,
+      "chipScore": 100,
+      "vpGrade": "strong",
+      "vpC": 23.4,
+      "vpD": 45.1
     }
   ],
   "stats": {
