@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:42:05.046Z",
+  "updatedAt": "2026-12-29T10:01:59.589Z",
   "items": {
     "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": {
       "ca": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
@@ -7,7 +7,7 @@
       "pairAddress": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
       "addedAt": 1798290036314,
       "lastSeenAt": 1798318815758,
-      "lastKlineCheckedAt": 1798537310197,
+      "lastKlineCheckedAt": 1798538509341,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -183,7 +183,7 @@
       "pairAddress": "2s3q4rGCtwZju46dRbhrfum1CNfW4XseGEsk8k9FPji5",
       "addedAt": 1798333216115,
       "lastSeenAt": 1798342816249,
-      "lastKlineCheckedAt": 1798536109957,
+      "lastKlineCheckedAt": 1798538461128,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -242,7 +242,7 @@
       "pairAddress": "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV",
       "addedAt": 1798436436721,
       "lastSeenAt": 1798459232804,
-      "lastKlineCheckedAt": 1798533678284,
+      "lastKlineCheckedAt": 1798538430240,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -301,7 +301,7 @@
       "pairAddress": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
       "addedAt": 1798438814950,
       "lastSeenAt": 1798465216368,
-      "lastKlineCheckedAt": 1798537278472,
+      "lastKlineCheckedAt": 1798538486290,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -475,7 +475,7 @@
       "symbol": "MEOWZILLA",
       "pairAddress": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
       "addedAt": 1798452018175,
-      "lastSeenAt": 1798537216143,
+      "lastSeenAt": 1798538420153,
       "lastKlineCheckedAt": 1798537289180,
       "sources": [
         "gecko_txns",
@@ -484,17 +484,17 @@
       "isBoosted": false,
       "state": "FORMING",
       "peakMcapUsd": 3771678,
-      "lastMcapUsd": 1213350,
-      "liquidityUsd": 78927,
-      "volume24hUsd": 2381398,
-      "turnoverRatio24h": 30.17,
-      "totalHolders": 7669,
-      "top10NonLpPct": 22.36,
+      "lastMcapUsd": 1226590,
+      "liquidityUsd": 79358,
+      "volume24hUsd": 2371344,
+      "turnoverRatio24h": 29.88,
+      "totalHolders": 7516,
+      "top10NonLpPct": 22.35,
       "insiderPct": 0,
       "chipStatus": "PASS_STRONG",
       "chipScore": 100,
       "buyRatio1h": 67,
-      "drawdownFromPeakPct": 67.8,
+      "drawdownFromPeakPct": 67.5,
       "volumeProfile": {
         "valid": true,
         "grade": "ok_dual",
@@ -535,7 +535,7 @@
       "pairAddress": "41C2j5wEWKN7W79KoWP6mnZWTG4ePnwMydd6nqbbMPTJ",
       "addedAt": 1798479616623,
       "lastSeenAt": 1798480821104,
-      "lastKlineCheckedAt": 1798537299633,
+      "lastKlineCheckedAt": 1798538498893,
       "sources": [
         "gecko_txns"
       ],
@@ -593,7 +593,7 @@
       "pairAddress": "D5jQjkL3Zn4XKRrBnM2QLnShEVfdMW9yxM8oFn9Lproc",
       "addedAt": 1798508413925,
       "lastSeenAt": 1798518016882,
-      "lastKlineCheckedAt": 1798537226735,
+      "lastKlineCheckedAt": 1798538473709,
       "sources": [
         "gecko_txns"
       ],
@@ -702,6 +702,33 @@
       },
       "lastTriggeredAt": null,
       "lastPatternNote": "仍在下探回撤低点（自由落体）"
+    },
+    "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
+      "ca": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
+      "symbol": "SI",
+      "pairAddress": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
+      "addedAt": 1798538420153,
+      "lastSeenAt": 1798538420153,
+      "lastKlineCheckedAt": 0,
+      "sources": [
+        "gecko_txns"
+      ],
+      "isBoosted": true,
+      "state": "LEG1_WATCHING",
+      "peakMcapUsd": 290860,
+      "lastMcapUsd": 290860,
+      "liquidityUsd": 35958,
+      "volume24hUsd": 933037,
+      "turnoverRatio24h": 25.95,
+      "totalHolders": 6365,
+      "top10NonLpPct": 20.92,
+      "insiderPct": 0,
+      "chipStatus": "PASS_STRONG",
+      "chipScore": 100,
+      "buyRatio1h": 61,
+      "drawdownFromPeakPct": 0,
+      "volumeProfile": null,
+      "lastTriggeredAt": null
     }
   }
 }
