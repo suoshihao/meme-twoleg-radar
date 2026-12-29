@@ -22,32 +22,13 @@
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282,
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798537216143
   },
-  "openSignals": [
-    {
-      "id": 29,
-      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "pairAddress": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "entryTs": 1798536600000,
-      "signalTime": "2026-12-29T09:41:07.904Z",
-      "stage": "consolidation",
-      "entryMcap": 842007,
-      "entryPrice": 0.0007735917317922168,
-      "stopPrice": 0.0006620814281602925,
-      "targetPrice": 0.0009966123390560654,
-      "sdPct": 0.1441,
-      "chipScore": 100,
-      "vpGrade": "single_c",
-      "vpC": 72.3,
-      "vpD": 9.6
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 28,
+    "settled": 29,
     "wins": 9,
     "partials": 0,
-    "losses": 18,
+    "losses": 19,
     "expired": 1,
-    "totalR": -0.004
+    "totalR": -1.004
   }
 }
