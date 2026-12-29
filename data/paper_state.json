@@ -1,5 +1,5 @@
 {
-  "nextId": 29,
+  "nextId": 30,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -19,9 +19,29 @@
     "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798057217441,
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593,
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935,
-    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282
+    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282,
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798537216143
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 29,
+      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "pairAddress": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "entryTs": 1798536600000,
+      "signalTime": "2026-12-29T09:41:07.904Z",
+      "stage": "consolidation",
+      "entryMcap": 842007,
+      "entryPrice": 0.0007735917317922168,
+      "stopPrice": 0.0006620814281602925,
+      "targetPrice": 0.0009966123390560654,
+      "sdPct": 0.1441,
+      "chipScore": 100,
+      "vpGrade": "single_c",
+      "vpC": 72.3,
+      "vpD": 9.6
+    }
+  ],
   "stats": {
     "settled": 28,
     "wins": 9,
