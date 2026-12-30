@@ -1,5 +1,5 @@
 {
-  "nextId": 30,
+  "nextId": 31,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -20,9 +20,28 @@
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798111239593,
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282,
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798537216143
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798632017949
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 30,
+      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "pairAddress": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "entryTs": 1798632000000,
+      "signalTime": "2026-12-30T12:01:37.150Z",
+      "stage": "consolidation",
+      "entryMcap": 842007,
+      "entryPrice": 0.0012155524757221556,
+      "stopPrice": 0.0010532801541674028,
+      "targetPrice": 0.0015400971188316613,
+      "sdPct": 0.1335,
+      "chipScore": 100,
+      "vpGrade": "strong",
+      "vpC": 69.3,
+      "vpD": 30.7
+    }
+  ],
   "stats": {
     "settled": 29,
     "wins": 9,
