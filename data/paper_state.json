@@ -25,24 +25,6 @@
   },
   "openSignals": [
     {
-      "id": 31,
-      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "pairAddress": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "entryTs": 1798700400000,
-      "signalTime": "2026-12-31T07:00:29.295Z",
-      "stage": "consolidation",
-      "entryMcap": 1247094,
-      "entryPrice": 0.0017278727186719718,
-      "stopPrice": 0.0014598970609844982,
-      "targetPrice": 0.002263824034046919,
-      "sdPct": 0.1551,
-      "chipScore": 50,
-      "vpGrade": "strong",
-      "vpC": 48.6,
-      "vpD": 51.4
-    },
-    {
       "id": 32,
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "symbol": "AINN",
@@ -62,11 +44,11 @@
     }
   ],
   "stats": {
-    "settled": 30,
+    "settled": 31,
     "wins": 10,
     "partials": 0,
-    "losses": 19,
+    "losses": 20,
     "expired": 1,
-    "totalR": 0.996
+    "totalR": -0.004
   }
 }
