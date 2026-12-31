@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:42:14.134Z",
+  "updatedAt": "2026-12-31T07:01:50.914Z",
   "items": {
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
       "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -7,12 +7,12 @@
       "pairAddress": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
       "addedAt": 1798452018175,
       "lastSeenAt": 1798681216512,
-      "lastKlineCheckedAt": 1798693310453,
+      "lastKlineCheckedAt": 1798700429294,
       "sources": [
         "gecko_trending"
       ],
       "isBoosted": false,
-      "state": "LEG1_WATCHING",
+      "state": "WINDOW_READY",
       "peakMcapUsd": 1250823,
       "lastMcapUsd": 1247094,
       "liquidityUsd": 109512,
@@ -29,34 +29,34 @@
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 35.2,
-        "vpD": 64.8,
-        "belowPct": 95.2,
-        "abovePct": 4.8,
-        "vwap": 0.0013298,
-        "vwapDiffPct": 35.2,
-        "pocPrice": 0.0012117,
-        "pocPct": 12.3,
+        "vpC": 48.6,
+        "vpD": 51.4,
+        "belowPct": 87.9,
+        "abovePct": 12.1,
+        "vwap": 0.001357,
+        "vwapDiffPct": 27.3,
+        "pocPrice": 0.0013674,
+        "pocPct": 10.2,
         "topWalls": [
           {
-            "price": 0.0012117,
-            "pct": 12.3,
+            "price": 0.0013674,
+            "pct": 10.2,
             "side": "support"
           },
           {
-            "price": 0.0013669,
-            "pct": 10.4,
+            "price": 0.0013127,
+            "pct": 8.7,
             "side": "support"
           },
           {
-            "price": 0.0012738,
-            "pct": 9.4,
+            "price": 0.0012306,
+            "pct": 8.4,
             "side": "support"
           }
         ]
       },
-      "lastTriggeredAt": 1798632017949,
-      "lastPatternNote": "回撤深度不足(20.8% < 25%)"
+      "lastTriggeredAt": 1798700418595,
+      "lastPatternNote": "横盘+VPstrong sd=15.5%"
     },
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
       "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -414,7 +414,7 @@
       "pairAddress": "31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH",
       "addedAt": 1798540817680,
       "lastSeenAt": 1798546814788,
-      "lastKlineCheckedAt": 1798698121777,
+      "lastKlineCheckedAt": 1798700498466,
       "sources": [
         "gecko_txns"
       ],
@@ -589,7 +589,7 @@
       "pairAddress": "7hGxjx98f8JfTsDXdEPxWgJBSHbYvwYmRmEjhCvaxmoT",
       "addedAt": 1798596018456,
       "lastSeenAt": 1798606820764,
-      "lastKlineCheckedAt": 1798698088257,
+      "lastKlineCheckedAt": 1798700475227,
       "sources": [
         "gecko_txns"
       ],
@@ -706,7 +706,7 @@
       "pairAddress": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
       "addedAt": 1798614019430,
       "lastSeenAt": 1798641618479,
-      "lastKlineCheckedAt": 1798698067301,
+      "lastKlineCheckedAt": 1798700462592,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -823,7 +823,7 @@
       "pairAddress": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798690825701,
-      "lastKlineCheckedAt": 1798698098646,
+      "lastKlineCheckedAt": 1798700485713,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -846,18 +846,18 @@
         "grade": "ok_dual",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 34,
+        "vpC": 34.6,
         "vpD": 24,
-        "belowPct": 44.8,
-        "abovePct": 55.2,
-        "vwap": 0.00030419,
-        "vwapDiffPct": -18.6,
+        "belowPct": 45.4,
+        "abovePct": 54.6,
+        "vwap": 0.00030401,
+        "vwapDiffPct": -16,
         "pocPrice": 0.00015809,
-        "pocPct": 10.7,
+        "pocPct": 10.6,
         "topWalls": [
           {
             "price": 0.00015809,
-            "pct": 10.7,
+            "pct": 10.6,
             "side": "support"
           },
           {
@@ -873,7 +873,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "rally sd=51.0% VP:ok_dual"
+      "lastPatternNote": "rally sd=52.5% VP:ok_dual"
     },
     "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
       "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
