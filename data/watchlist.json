@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:01:51.648Z",
+  "updatedAt": "2026-12-31T23:21:53.009Z",
   "items": {
     "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
       "ca": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
@@ -182,7 +182,7 @@
       "pairAddress": "31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH",
       "addedAt": 1798540817680,
       "lastSeenAt": 1798546814788,
-      "lastKlineCheckedAt": 1798756821496,
+      "lastKlineCheckedAt": 1798759264869,
       "sources": [
         "gecko_txns"
       ],
@@ -240,7 +240,7 @@
       "pairAddress": "CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe",
       "addedAt": 1798567217816,
       "lastSeenAt": 1798605615349,
-      "lastKlineCheckedAt": 1798756885579,
+      "lastKlineCheckedAt": 1798759275281,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -357,7 +357,7 @@
       "pairAddress": "7hGxjx98f8JfTsDXdEPxWgJBSHbYvwYmRmEjhCvaxmoT",
       "addedAt": 1798596018456,
       "lastSeenAt": 1798606820764,
-      "lastKlineCheckedAt": 1798756898166,
+      "lastKlineCheckedAt": 1798759285637,
       "sources": [
         "gecko_txns"
       ],
@@ -533,7 +533,7 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798758063379,
+      "lastKlineCheckedAt": 1798759298188,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -556,12 +556,12 @@
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 44.3,
-        "vpD": 51,
-        "belowPct": 67.6,
-        "abovePct": 32.4,
-        "vwap": 0.0012428,
-        "vwapDiffPct": 25,
+        "vpC": 39.2,
+        "vpD": 45,
+        "belowPct": 64.2,
+        "abovePct": 35.8,
+        "vwap": 0.0012454,
+        "vwapDiffPct": 18.3,
         "pocPrice": 0.0010875,
         "pocPct": 8.7,
         "topWalls": [
@@ -583,7 +583,7 @@
         ]
       },
       "lastTriggeredAt": 1798713615235,
-      "lastPatternNote": "rally sd=45.6% VP:strong"
+      "lastPatternNote": "rally sd=42.7% VP:strong"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -591,7 +591,7 @@
       "pairAddress": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798690825701,
-      "lastKlineCheckedAt": 1798758086447,
+      "lastKlineCheckedAt": 1798759310808,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -615,11 +615,11 @@
         "passStrong": false,
         "passSupport": false,
         "vpC": 0.9,
-        "vpD": 1.1,
-        "belowPct": 1.5,
-        "abovePct": 98.5,
-        "vwap": 0.00029012,
-        "vwapDiffPct": -87.6,
+        "vpD": 1.3,
+        "belowPct": 2,
+        "abovePct": 98,
+        "vwap": 0.00029004,
+        "vwapDiffPct": -85.8,
         "pocPrice": 0.00015809,
         "pocPct": 10.6,
         "topWalls": [
@@ -641,7 +641,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "rally sd=33.1% VP:weak"
+      "lastPatternNote": "rally sd=41.5% VP:weak"
     },
     "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
       "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -706,7 +706,7 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798753287785,
+      "lastKlineCheckedAt": 1798759223704,
       "sources": [
         "gecko_txns"
       ],
@@ -728,12 +728,12 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 0.1,
+        "vpC": 0.6,
         "vpD": 0,
-        "belowPct": 0,
-        "abovePct": 100,
-        "vwap": 0.00022237,
-        "vwapDiffPct": -90.9,
+        "belowPct": 0.2,
+        "abovePct": 99.8,
+        "vwap": 0.00022193,
+        "vwapDiffPct": -88.6,
         "pocPrice": 0.00025437,
         "pocPct": 14.2,
         "topWalls": [
@@ -744,7 +744,7 @@
           },
           {
             "price": 0.00019028,
-            "pct": 13.4,
+            "pct": 13.3,
             "side": "resistance"
           },
           {
@@ -755,7 +755,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升倍数不足(1.49x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.45x < 1.5x)"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
