@@ -1,65 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:02:04.591Z",
+  "updatedAt": "2027-01-01T10:22:01.719Z",
   "items": {
-    "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
-      "ca": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
-      "symbol": "SI",
-      "pairAddress": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
-      "addedAt": 1798538420153,
-      "lastSeenAt": 1798552819164,
-      "lastKlineCheckedAt": 1798796486101,
-      "sources": [
-        "gecko_txns",
-        "gecko_trending"
-      ],
-      "isBoosted": true,
-      "state": "FORMING",
-      "peakMcapUsd": 403309,
-      "lastMcapUsd": 231891,
-      "liquidityUsd": 32648,
-      "volume24hUsd": 1366122,
-      "turnoverRatio24h": 41.84,
-      "totalHolders": 10707,
-      "top10NonLpPct": 19.34,
-      "insiderPct": 0,
-      "chipStatus": "PASS_STRONG",
-      "chipScore": 100,
-      "buyRatio1h": 67.6,
-      "drawdownFromPeakPct": 42.5,
-      "volumeProfile": {
-        "valid": true,
-        "grade": "weak",
-        "passStrong": false,
-        "passSupport": false,
-        "vpC": 0,
-        "vpD": 0,
-        "belowPct": 0,
-        "abovePct": 100,
-        "vwap": 0.00029714,
-        "vwapDiffPct": -99.5,
-        "pocPrice": 0.00019083,
-        "pocPct": 18.7,
-        "topWalls": [
-          {
-            "price": 0.00019083,
-            "pct": 18.7,
-            "side": "resistance"
-          },
-          {
-            "price": 0.00028913,
-            "pct": 15.7,
-            "side": "resistance"
-          },
-          {
-            "price": 0.00033126,
-            "pct": 15.7,
-            "side": "resistance"
-          }
-        ]
-      },
-      "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=7.0% VP:weak"
-    },
     "8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": {
       "ca": "8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X",
       "symbol": "Hedwig",
@@ -241,7 +182,7 @@
       "pairAddress": "7hGxjx98f8JfTsDXdEPxWgJBSHbYvwYmRmEjhCvaxmoT",
       "addedAt": 1798596018456,
       "lastSeenAt": 1798606820764,
-      "lastKlineCheckedAt": 1798796424004,
+      "lastKlineCheckedAt": 1798798826223,
       "sources": [
         "gecko_txns"
       ],
@@ -299,7 +240,7 @@
       "pairAddress": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm",
       "addedAt": 1798598415496,
       "lastSeenAt": 1798608015539,
-      "lastKlineCheckedAt": 1798797698426,
+      "lastKlineCheckedAt": 1798798898821,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -417,7 +358,7 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798797711558,
+      "lastKlineCheckedAt": 1798798909275,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -440,28 +381,28 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 32.9,
-        "vpD": 10.2,
-        "belowPct": 27,
-        "abovePct": 73,
-        "vwap": 0.0014329,
-        "vwapDiffPct": -21.3,
-        "pocPrice": 0.0010875,
-        "pocPct": 9.3,
+        "vpC": 32.4,
+        "vpD": 9.3,
+        "belowPct": 18.1,
+        "abovePct": 81.9,
+        "vwap": 0.0014424,
+        "vwapDiffPct": -24.1,
+        "pocPrice": 0.0018892,
+        "pocPct": 16.3,
         "topWalls": [
           {
-            "price": 0.0010875,
-            "pct": 9.3,
-            "side": "support"
-          },
-          {
-            "price": 0.0019358,
-            "pct": 9,
+            "price": 0.0018892,
+            "pct": 16.3,
             "side": "resistance"
           },
           {
-            "price": 0.0018752,
-            "pct": 8.4,
+            "price": 0.0011139,
+            "pct": 10.1,
+            "side": "resistance"
+          },
+          {
+            "price": 0.0018295,
+            "pct": 7,
             "side": "resistance"
           }
         ]
@@ -475,7 +416,7 @@
       "pairAddress": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798690825701,
-      "lastKlineCheckedAt": 1798797666015,
+      "lastKlineCheckedAt": 1798798867312,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -498,34 +439,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 2.8,
+        "vpC": 5,
         "vpD": 0,
         "belowPct": 0.3,
         "abovePct": 99.7,
-        "vwap": 0.00021698,
-        "vwapDiffPct": -86.7,
+        "vwap": 0.00021404,
+        "vwapDiffPct": -86.1,
         "pocPrice": 0.00020598,
-        "pocPct": 10.4,
+        "pocPct": 10.9,
         "topWalls": [
           {
             "price": 0.00020598,
-            "pct": 10.4,
+            "pct": 10.9,
             "side": "resistance"
           },
           {
             "price": 0.00026171,
-            "pct": 8.9,
+            "pct": 7.3,
             "side": "resistance"
           },
           {
-            "price": 0.00028029,
-            "pct": 7,
+            "price": 0.00022456,
+            "pct": 6.4,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升倍数不足(1.18x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.21x < 1.5x)"
     },
     "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
       "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -533,7 +474,7 @@
       "pairAddress": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798797687744,
+      "lastKlineCheckedAt": 1798798888306,
       "sources": [
         "gecko_trending"
       ],
@@ -555,12 +496,12 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 31.7,
-        "vpD": 1,
-        "belowPct": 14.7,
-        "abovePct": 85.3,
-        "vwap": 0.00016736,
-        "vwapDiffPct": -36.5,
+        "vpC": 28.9,
+        "vpD": 5.8,
+        "belowPct": 18,
+        "abovePct": 82,
+        "vwap": 0.00016644,
+        "vwapDiffPct": -32.4,
         "pocPrice": 0.00020813,
         "pocPct": 7.6,
         "topWalls": [
@@ -582,7 +523,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升倍数不足(1.50x < 1.5x)"
+      "lastPatternNote": "拉升倍数不足(1.40x < 1.5x)"
     },
     "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": {
       "ca": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump",
@@ -590,7 +531,7 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798797677163,
+      "lastKlineCheckedAt": 1798798877937,
       "sources": [
         "gecko_txns"
       ],
@@ -612,34 +553,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 2.5,
-        "vpD": 0,
-        "belowPct": 1,
-        "abovePct": 99,
-        "vwap": 0.00024153,
-        "vwapDiffPct": -89.6,
-        "pocPrice": 0.00036974,
-        "pocPct": 30.8,
+        "vpC": 3.9,
+        "vpD": 0.4,
+        "belowPct": 2.9,
+        "abovePct": 97.1,
+        "vwap": 0.00018519,
+        "vwapDiffPct": -84.8,
+        "pocPrice": 0.00022713,
+        "pocPct": 12.8,
         "topWalls": [
           {
-            "price": 0.00036974,
-            "pct": 30.8,
+            "price": 0.00022713,
+            "pct": 12.8,
             "side": "resistance"
           },
           {
-            "price": 0.00022874,
-            "pct": 8.9,
+            "price": 0.00020444,
+            "pct": 10.3,
             "side": "resistance"
           },
           {
-            "price": 0.0002031,
-            "pct": 7.1,
+            "price": 0.00038597,
+            "pct": 10,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=3.0% VP:weak"
+      "lastPatternNote": "consolidation sd=17.1% VP:weak"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
