@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:02:14.972Z",
+  "updatedAt": "2027-01-01T03:21:52.199Z",
   "items": {
     "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
       "ca": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
@@ -124,7 +124,7 @@
       "pairAddress": "31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH",
       "addedAt": 1798540817680,
       "lastSeenAt": 1798546814788,
-      "lastKlineCheckedAt": 1798771321964,
+      "lastKlineCheckedAt": 1798773663663,
       "sources": [
         "gecko_txns"
       ],
@@ -241,7 +241,7 @@
       "pairAddress": "G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE",
       "addedAt": 1798591216756,
       "lastSeenAt": 1798593617362,
-      "lastKlineCheckedAt": 1798772486678,
+      "lastKlineCheckedAt": 1798773697257,
       "sources": [
         "gecko_txns"
       ],
@@ -299,7 +299,7 @@
       "pairAddress": "7hGxjx98f8JfTsDXdEPxWgJBSHbYvwYmRmEjhCvaxmoT",
       "addedAt": 1798596018456,
       "lastSeenAt": 1798606820764,
-      "lastKlineCheckedAt": 1798772474036,
+      "lastKlineCheckedAt": 1798773686928,
       "sources": [
         "gecko_txns"
       ],
@@ -416,7 +416,7 @@
       "pairAddress": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
       "addedAt": 1798614019430,
       "lastSeenAt": 1798641618479,
-      "lastKlineCheckedAt": 1798772509780,
+      "lastKlineCheckedAt": 1798773709998,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -533,7 +533,7 @@
       "pairAddress": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798690825701,
-      "lastKlineCheckedAt": 1798770098062,
+      "lastKlineCheckedAt": 1798773622466,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -556,34 +556,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 1.1,
-        "vpD": 1.1,
-        "belowPct": 1.5,
-        "abovePct": 98.5,
-        "vwap": 0.00028963,
-        "vwapDiffPct": -87.7,
-        "pocPrice": 0.00015809,
-        "pocPct": 10.6,
+        "vpC": 1.2,
+        "vpD": 0,
+        "belowPct": 0.4,
+        "abovePct": 99.6,
+        "vwap": 0.00030393,
+        "vwapDiffPct": -88.3,
+        "pocPrice": 0.00034654,
+        "pocPct": 11,
         "topWalls": [
           {
-            "price": 0.00015809,
-            "pct": 10.6,
+            "price": 0.00034654,
+            "pct": 11,
             "side": "resistance"
           },
           {
-            "price": 0.00033714,
-            "pct": 9.3,
+            "price": 0.00024906,
+            "pct": 10,
             "side": "resistance"
           },
           {
-            "price": 0.00021777,
-            "pct": 8.9,
+            "price": 0.00021007,
+            "pct": 9.7,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=14.4% VP:weak"
+      "lastPatternNote": "consolidation sd=8.7% VP:weak"
     },
     "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
       "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -648,7 +648,7 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798772452767,
+      "lastKlineCheckedAt": 1798773674392,
       "sources": [
         "gecko_txns"
       ],
@@ -670,12 +670,12 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 0.5,
+        "vpC": 0.4,
         "vpD": 0,
         "belowPct": 0.2,
         "abovePct": 99.8,
         "vwap": 0.00022174,
-        "vwapDiffPct": -89.7,
+        "vwapDiffPct": -90.1,
         "pocPrice": 0.00025437,
         "pocPct": 14.2,
         "topWalls": [
@@ -697,7 +697,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=15.9% VP:weak"
+      "lastPatternNote": "consolidation sd=12.3% VP:weak"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
