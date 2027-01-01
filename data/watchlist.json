@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:21:53.295Z",
+  "updatedAt": "2027-01-01T02:42:14.410Z",
   "items": {
     "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
       "ca": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
@@ -7,7 +7,7 @@
       "pairAddress": "GSG7yTW4Rew4FwP9aWkwiJ4aD6JiGLBfiu1hupS9q7vy",
       "addedAt": 1798526415164,
       "lastSeenAt": 1798526415164,
-      "lastKlineCheckedAt": 1798770022766,
+      "lastKlineCheckedAt": 1798771298758,
       "sources": [
         "gecko_txns"
       ],
@@ -65,7 +65,7 @@
       "pairAddress": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
       "addedAt": 1798538420153,
       "lastSeenAt": 1798552819164,
-      "lastKlineCheckedAt": 1798769177096,
+      "lastKlineCheckedAt": 1798771267196,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -124,7 +124,7 @@
       "pairAddress": "31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH",
       "addedAt": 1798540817680,
       "lastSeenAt": 1798546814788,
-      "lastKlineCheckedAt": 1798770087163,
+      "lastKlineCheckedAt": 1798771321964,
       "sources": [
         "gecko_txns"
       ],
@@ -182,7 +182,7 @@
       "pairAddress": "CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe",
       "addedAt": 1798567217816,
       "lastSeenAt": 1798605615349,
-      "lastKlineCheckedAt": 1798770074552,
+      "lastKlineCheckedAt": 1798771311491,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -210,14 +210,14 @@
         "vpD": 0,
         "belowPct": 0,
         "abovePct": 100,
-        "vwap": 0.00036514,
+        "vwap": 0.00036596,
         "vwapDiffPct": -99.6,
         "pocPrice": 0.0001806,
-        "pocPct": 19.8,
+        "pocPct": 19.9,
         "topWalls": [
           {
             "price": 0.0001806,
-            "pct": 19.8,
+            "pct": 19.9,
             "side": "resistance"
           },
           {
@@ -357,7 +357,7 @@
       "pairAddress": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm",
       "addedAt": 1798598415496,
       "lastSeenAt": 1798608015539,
-      "lastKlineCheckedAt": 1798769234732,
+      "lastKlineCheckedAt": 1798771288075,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -416,7 +416,7 @@
       "pairAddress": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
       "addedAt": 1798614019430,
       "lastSeenAt": 1798641618479,
-      "lastKlineCheckedAt": 1798769211103,
+      "lastKlineCheckedAt": 1798771277612,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -475,13 +475,13 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798768867357,
+      "lastKlineCheckedAt": 1798771236254,
       "sources": [
         "gecko_trending",
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "RALLY_OBSERVE",
+      "state": "FORMING",
       "peakMcapUsd": 564184,
       "lastMcapUsd": 564184,
       "liquidityUsd": 58689,
@@ -498,19 +498,19 @@
         "grade": "ok_dual",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 31.5,
-        "vpD": 21.5,
-        "belowPct": 32.9,
-        "abovePct": 67.1,
-        "vwap": 0.0012992,
-        "vwapDiffPct": -16.7,
+        "vpC": 31.2,
+        "vpD": 25.1,
+        "belowPct": 43.7,
+        "abovePct": 56.3,
+        "vwap": 0.0013016,
+        "vwapDiffPct": -10,
         "pocPrice": 0.0010875,
-        "pocPct": 9.9,
+        "pocPct": 10.1,
         "topWalls": [
           {
             "price": 0.0010875,
-            "pct": 9.9,
-            "side": "resistance"
+            "pct": 10.1,
+            "side": "support"
           },
           {
             "price": 0.0019358,
@@ -525,7 +525,7 @@
         ]
       },
       "lastTriggeredAt": 1798713615235,
-      "lastPatternNote": "拉升中 sd=22.0% VP:ok_dual"
+      "lastPatternNote": "consolidation sd=17.0% VP:ok_dual"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
