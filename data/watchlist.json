@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:42:03.391Z",
+  "updatedAt": "2027-01-01T04:02:14.976Z",
   "items": {
     "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
       "ca": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
@@ -7,7 +7,7 @@
       "pairAddress": "GSG7yTW4Rew4FwP9aWkwiJ4aD6JiGLBfiu1hupS9q7vy",
       "addedAt": 1798526415164,
       "lastSeenAt": 1798526415164,
-      "lastKlineCheckedAt": 1798774877352,
+      "lastKlineCheckedAt": 1798776109665,
       "sources": [
         "gecko_txns"
       ],
@@ -65,7 +65,7 @@
       "pairAddress": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
       "addedAt": 1798538420153,
       "lastSeenAt": 1798552819164,
-      "lastKlineCheckedAt": 1798774866896,
+      "lastKlineCheckedAt": 1798776099202,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -124,7 +124,7 @@
       "pairAddress": "31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH",
       "addedAt": 1798540817680,
       "lastSeenAt": 1798546814788,
-      "lastKlineCheckedAt": 1798774898121,
+      "lastKlineCheckedAt": 1798776122526,
       "sources": [
         "gecko_txns"
       ],
@@ -357,7 +357,7 @@
       "pairAddress": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm",
       "addedAt": 1798598415496,
       "lastSeenAt": 1798608015539,
-      "lastKlineCheckedAt": 1798771288075,
+      "lastKlineCheckedAt": 1798776036967,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -416,7 +416,7 @@
       "pairAddress": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
       "addedAt": 1798614019430,
       "lastSeenAt": 1798641618479,
-      "lastKlineCheckedAt": 1798773709998,
+      "lastKlineCheckedAt": 1798776078342,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -475,7 +475,7 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798774825711,
+      "lastKlineCheckedAt": 1798776088729,
       "sources": [
         "gecko_trending",
         "gecko_txns"
@@ -498,19 +498,19 @@
         "grade": "ok_dual",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 29.3,
-        "vpD": 23.3,
-        "belowPct": 39.4,
-        "abovePct": 60.6,
-        "vwap": 0.0013161,
-        "vwapDiffPct": -13,
+        "vpC": 25.7,
+        "vpD": 19.4,
+        "belowPct": 26,
+        "abovePct": 74,
+        "vwap": 0.0013217,
+        "vwapDiffPct": -23.9,
         "pocPrice": 0.0010875,
         "pocPct": 10,
         "topWalls": [
           {
             "price": 0.0010875,
             "pct": 10,
-            "side": "support"
+            "side": "resistance"
           },
           {
             "price": 0.0019358,
@@ -525,7 +525,7 @@
         ]
       },
       "lastTriggeredAt": 1798713615235,
-      "lastPatternNote": "consolidation sd=10.7% VP:ok_dual"
+      "lastPatternNote": "consolidation sd=6.3% VP:ok_dual"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -648,7 +648,7 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798773674392,
+      "lastKlineCheckedAt": 1798776067918,
       "sources": [
         "gecko_txns"
       ],
@@ -672,10 +672,10 @@
         "passSupport": false,
         "vpC": 0.4,
         "vpD": 0,
-        "belowPct": 0.2,
-        "abovePct": 99.8,
-        "vwap": 0.00022174,
-        "vwapDiffPct": -90.1,
+        "belowPct": 0.1,
+        "abovePct": 99.9,
+        "vwap": 0.00022171,
+        "vwapDiffPct": -90.4,
         "pocPrice": 0.00025437,
         "pocPct": 14.2,
         "topWalls": [
@@ -697,7 +697,7 @@
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "consolidation sd=12.3% VP:weak"
+      "lastPatternNote": "consolidation sd=10.6% VP:weak"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
