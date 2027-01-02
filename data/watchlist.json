@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:40:55.889Z",
+  "updatedAt": "2027-01-02T15:01:01.358Z",
   "items": {
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -180,12 +180,12 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798899624497,
+      "lastKlineCheckedAt": 1798902028453,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "RALLY_OBSERVE",
+      "state": "FORMING",
       "peakMcapUsd": 209026,
       "lastMcapUsd": 209026,
       "liquidityUsd": 34822,
@@ -199,37 +199,37 @@
       "drawdownFromPeakPct": 0,
       "volumeProfile": {
         "valid": true,
-        "grade": "weak",
-        "passStrong": false,
-        "passSupport": false,
-        "vpC": 81.8,
-        "vpD": 3.1,
-        "belowPct": 38.8,
-        "abovePct": 61.2,
-        "vwap": 0.00002504,
-        "vwapDiffPct": -7.2,
+        "grade": "strong",
+        "passStrong": true,
+        "passSupport": true,
+        "vpC": 73.3,
+        "vpD": 26.7,
+        "belowPct": 85.2,
+        "abovePct": 14.8,
+        "vwap": 0.000025414,
+        "vwapDiffPct": 18.1,
         "pocPrice": 0.000025033,
-        "pocPct": 10.1,
+        "pocPct": 9.6,
         "topWalls": [
           {
             "price": 0.000025033,
-            "pct": 10.1,
-            "side": "resistance"
+            "pct": 9.6,
+            "side": "support"
+          },
+          {
+            "price": 0.000028834,
+            "pct": 9.2,
+            "side": "support"
           },
           {
             "price": 0.000030735,
-            "pct": 8.8,
-            "side": "resistance"
-          },
-          {
-            "price": 0.000026459,
-            "pct": 8.8,
+            "pct": 8.3,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "拉升中 sd=14.9% VP:weak"
+      "lastPatternNote": "rally sd=34.2% VP:strong"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
@@ -237,7 +237,7 @@
       "pairAddress": "7GibsHGNmAhyUteBaHZpJp22SjC7Y7BJaUcXE3vvEJQV",
       "addedAt": 1798680014573,
       "lastSeenAt": 1798681216512,
-      "lastKlineCheckedAt": 1798898425310,
+      "lastKlineCheckedAt": 1798902026155,
       "sources": [
         "gecko_txns"
       ],
