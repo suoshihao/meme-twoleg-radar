@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:21:06.864Z",
+  "updatedAt": "2027-01-02T05:41:07.564Z",
   "items": {
     "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
       "ca": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
@@ -7,7 +7,7 @@
       "pairAddress": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
       "addedAt": 1798614019430,
       "lastSeenAt": 1798641618479,
-      "lastKlineCheckedAt": 1798867264662,
+      "lastKlineCheckedAt": 1798868465361,
       "sources": [
         "gecko_txns",
         "gecko_trending"
@@ -239,12 +239,12 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798863675159,
+      "lastKlineCheckedAt": 1798868423953,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "LEG1_WATCHING",
+      "state": "FORMING",
       "peakMcapUsd": 209026,
       "lastMcapUsd": 209026,
       "liquidityUsd": 34822,
@@ -261,34 +261,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 59.2,
-        "vpD": 1,
-        "belowPct": 20,
-        "abovePct": 80,
-        "vwap": 0.000027964,
-        "vwapDiffPct": -19,
-        "pocPrice": 0.000027918,
-        "pocPct": 13.4,
+        "vpC": 52.5,
+        "vpD": 1.1,
+        "belowPct": 18.3,
+        "abovePct": 81.7,
+        "vwap": 0.000026296,
+        "vwapDiffPct": -17.5,
+        "pocPrice": 0.000027631,
+        "pocPct": 13.1,
         "topWalls": [
           {
-            "price": 0.000027918,
-            "pct": 13.4,
+            "price": 0.000027631,
+            "pct": 13.1,
             "side": "resistance"
           },
           {
-            "price": 0.000026331,
-            "pct": 8.9,
+            "price": 0.000026317,
+            "pct": 10.4,
             "side": "resistance"
           },
           {
-            "price": 0.0000303,
-            "pct": 8.2,
+            "price": 0.00003026,
+            "pct": 7.4,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "尚未形成有效回升或缩量横盘"
+      "lastPatternNote": "consolidation sd=3.0% VP:weak"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
