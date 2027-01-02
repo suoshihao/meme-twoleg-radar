@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:20:59.808Z",
+  "updatedAt": "2027-01-02T14:40:55.889Z",
   "items": {
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -7,13 +7,13 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798897225374,
+      "lastKlineCheckedAt": 1798900820634,
       "sources": [
         "gecko_trending",
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "LEG1_WATCHING",
+      "state": "RALLY_OBSERVE",
       "peakMcapUsd": 564184,
       "lastMcapUsd": 564184,
       "liquidityUsd": 58689,
@@ -30,34 +30,34 @@
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 35.1,
-        "vpD": 59.9,
-        "belowPct": 66.5,
-        "abovePct": 33.5,
-        "vwap": 0.0013324,
-        "vwapDiffPct": 32.1,
+        "vpC": 34.6,
+        "vpD": 56.2,
+        "belowPct": 64.7,
+        "abovePct": 35.3,
+        "vwap": 0.0013414,
+        "vwapDiffPct": 26.5,
         "pocPrice": 0.00076369,
-        "pocPct": 9,
+        "pocPct": 9.1,
         "topWalls": [
           {
             "price": 0.00076369,
-            "pct": 9,
+            "pct": 9.1,
             "side": "support"
           },
           {
             "price": 0.00085938,
-            "pct": 7.4,
+            "pct": 7.5,
             "side": "support"
           },
           {
             "price": 0.0020076,
-            "pct": 7.2,
+            "pct": 7.3,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": 1798888810554,
-      "lastPatternNote": "尚未形成有效回升或缩量横盘"
+      "lastPatternNote": "拉升中 sd=13.8% VP:strong"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -123,7 +123,7 @@
       "pairAddress": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798898422964,
+      "lastKlineCheckedAt": 1798900822980,
       "sources": [
         "gecko_trending"
       ],
@@ -145,12 +145,12 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 87.6,
+        "vpC": 75.1,
         "vpD": 0,
-        "belowPct": 44.3,
-        "abovePct": 55.7,
-        "vwap": 0.00010273,
-        "vwapDiffPct": -4.7,
+        "belowPct": 29.4,
+        "abovePct": 70.6,
+        "vwap": 0.00010269,
+        "vwapDiffPct": -11.2,
         "pocPrice": 0.000079991,
         "pocPct": 8.6,
         "topWalls": [
@@ -167,7 +167,7 @@
           {
             "price": 0.000093233,
             "pct": 7.8,
-            "side": "support"
+            "side": "resistance"
           }
         ]
       },
