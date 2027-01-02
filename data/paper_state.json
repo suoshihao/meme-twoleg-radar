@@ -1,5 +1,5 @@
 {
-  "nextId": 33,
+  "nextId": 34,
   "lastSeenByCa": {
     "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796901813941,
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": 1796901813941,
@@ -21,9 +21,28 @@
     "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798245617935,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798516815282,
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798700418595,
-    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798713615235
+    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798888810554
   },
-  "openSignals": [],
+  "openSignals": [
+    {
+      "id": 33,
+      "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "symbol": "AINN",
+      "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
+      "entryTs": 1798888500000,
+      "signalTime": "2027-01-02T11:20:21.462Z",
+      "stage": "consolidation",
+      "entryMcap": 564184,
+      "entryPrice": 0.0019730357736103036,
+      "stopPrice": 0.001708837707709163,
+      "targetPrice": 0.002501431905412585,
+      "sdPct": 0.1339,
+      "chipScore": 50,
+      "vpGrade": "strong",
+      "vpC": 32.7,
+      "vpD": 67.3
+    }
+  ],
   "stats": {
     "settled": 32,
     "wins": 10,
