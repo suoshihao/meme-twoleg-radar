@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:21:00.850Z",
+  "updatedAt": "2027-01-02T07:40:54.808Z",
   "items": {
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -180,12 +180,12 @@
       "pairAddress": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798872062893,
+      "lastKlineCheckedAt": 1798875621899,
       "sources": [
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "LEG1_WATCHING",
+      "state": "FORMING",
       "peakMcapUsd": 209026,
       "lastMcapUsd": 209026,
       "liquidityUsd": 34822,
@@ -202,34 +202,34 @@
         "grade": "weak",
         "passStrong": false,
         "passSupport": false,
-        "vpC": 44,
-        "vpD": 1.2,
-        "belowPct": 12.2,
-        "abovePct": 87.8,
-        "vwap": 0.000025764,
-        "vwapDiffPct": -18.8,
-        "pocPrice": 0.000027785,
-        "pocPct": 14.4,
+        "vpC": 58.3,
+        "vpD": 1.3,
+        "belowPct": 15.1,
+        "abovePct": 84.9,
+        "vwap": 0.000025409,
+        "vwapDiffPct": -16.4,
+        "pocPrice": 0.000030431,
+        "pocPct": 10.9,
         "topWalls": [
           {
-            "price": 0.000027785,
-            "pct": 14.4,
-            "side": "resistance"
-          },
-          {
             "price": 0.000030431,
-            "pct": 9.8,
+            "pct": 10.9,
             "side": "resistance"
           },
           {
             "price": 0.000028843,
-            "pct": 7.6,
+            "pct": 8.5,
+            "side": "resistance"
+          },
+          {
+            "price": 0.000026197,
+            "pct": 7.7,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": null,
-      "lastPatternNote": "尚未形成有效回升或缩量横盘"
+      "lastPatternNote": "consolidation sd=4.6% VP:weak"
     },
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
       "ca": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
