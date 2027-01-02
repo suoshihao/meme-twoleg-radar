@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:20:57.657Z",
+  "updatedAt": "2027-01-02T08:40:58.876Z",
   "items": {
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -7,13 +7,13 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798874427898,
+      "lastKlineCheckedAt": 1798879225895,
       "sources": [
         "gecko_trending",
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "LEG1_WATCHING",
+      "state": "FORMING",
       "peakMcapUsd": 564184,
       "lastMcapUsd": 564184,
       "liquidityUsd": 58689,
@@ -30,34 +30,34 @@
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 30.4,
-        "vpD": 69.6,
-        "belowPct": 85.7,
-        "abovePct": 14.3,
-        "vwap": 0.0011713,
-        "vwapDiffPct": 47.4,
-        "pocPrice": 0.00093575,
-        "pocPct": 8.2,
+        "vpC": 23.5,
+        "vpD": 76.5,
+        "belowPct": 96,
+        "abovePct": 4,
+        "vwap": 0.0012786,
+        "vwapDiffPct": 77.6,
+        "pocPrice": 0.00076369,
+        "pocPct": 8.8,
         "topWalls": [
           {
-            "price": 0.00093575,
-            "pct": 8.2,
+            "price": 0.00076369,
+            "pct": 8.8,
             "side": "support"
           },
           {
-            "price": 0.00084601,
-            "pct": 8.2,
+            "price": 0.0010986,
+            "pct": 7.4,
             "side": "support"
           },
           {
-            "price": 0.00080114,
-            "pct": 6.9,
+            "price": 0.00085938,
+            "pct": 7.3,
             "side": "support"
           }
         ]
       },
       "lastTriggeredAt": 1798713615235,
-      "lastPatternNote": "仍在下探回撤低点（自由落体）"
+      "lastPatternNote": "rally sd=31.0% VP:strong"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
