@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:01:02.806Z",
+  "updatedAt": "2027-01-02T12:20:56.137Z",
   "items": {
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
       "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -7,13 +7,13 @@
       "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
       "addedAt": 1798671619101,
       "lastSeenAt": 1798671619101,
-      "lastKlineCheckedAt": 1798888821462,
+      "lastKlineCheckedAt": 1798892419345,
       "sources": [
         "gecko_trending",
         "gecko_txns"
       ],
       "isBoosted": false,
-      "state": "WINDOW_READY",
+      "state": "LEG1_WATCHING",
       "peakMcapUsd": 564184,
       "lastMcapUsd": 564184,
       "liquidityUsd": 58689,
@@ -30,34 +30,34 @@
         "grade": "strong",
         "passStrong": true,
         "passSupport": true,
-        "vpC": 32.7,
-        "vpD": 67.3,
-        "belowPct": 83.1,
-        "abovePct": 16.9,
-        "vwap": 0.0013204,
-        "vwapDiffPct": 49.4,
+        "vpC": 34.6,
+        "vpD": 60.3,
+        "belowPct": 69.4,
+        "abovePct": 30.6,
+        "vwap": 0.0013199,
+        "vwapDiffPct": 33.3,
         "pocPrice": 0.00076369,
-        "pocPct": 8.8,
+        "pocPct": 9.1,
         "topWalls": [
           {
             "price": 0.00076369,
-            "pct": 8.8,
+            "pct": 9.1,
             "side": "support"
           },
           {
             "price": 0.00085938,
-            "pct": 7.2,
+            "pct": 7.5,
             "side": "support"
           },
           {
             "price": 0.0020076,
-            "pct": 7,
+            "pct": 7.3,
             "side": "resistance"
           }
         ]
       },
       "lastTriggeredAt": 1798888810554,
-      "lastPatternNote": "横盘+VPstrong sd=13.4%"
+      "lastPatternNote": "仍在下探回撤低点（自由落体）"
     },
     "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
       "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -237,7 +237,7 @@
       "pairAddress": "7GibsHGNmAhyUteBaHZpJp22SjC7Y7BJaUcXE3vvEJQV",
       "addedAt": 1798680014573,
       "lastSeenAt": 1798681216512,
-      "lastKlineCheckedAt": 1798890021741,
+      "lastKlineCheckedAt": 1798892421681,
       "sources": [
         "gecko_txns"
       ],

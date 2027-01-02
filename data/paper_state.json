@@ -23,32 +23,13 @@
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798700418595,
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798888810554
   },
-  "openSignals": [
-    {
-      "id": 33,
-      "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "symbol": "AINN",
-      "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-      "entryTs": 1798888500000,
-      "signalTime": "2027-01-02T11:20:21.462Z",
-      "stage": "consolidation",
-      "entryMcap": 564184,
-      "entryPrice": 0.0019730357736103036,
-      "stopPrice": 0.001708837707709163,
-      "targetPrice": 0.002501431905412585,
-      "sdPct": 0.1339,
-      "chipScore": 50,
-      "vpGrade": "strong",
-      "vpC": 32.7,
-      "vpD": 67.3
-    }
-  ],
+  "openSignals": [],
   "stats": {
-    "settled": 32,
+    "settled": 33,
     "wins": 10,
     "partials": 0,
-    "losses": 21,
+    "losses": 22,
     "expired": 1,
-    "totalR": -1.004
+    "totalR": -2.004
   }
 }
